@@ -8,7 +8,14 @@ Esta sección recorre los conceptos necesarios para el resto del trabajo: qué s
 
 La forma más fiable de medir la calidad de una imagen es preguntar a un grupo de personas, pero es cara y lenta. Por eso la IQA objetiva intenta predecir esas opiniones con modelos automáticos, que se entrenan o se validan con la puntuación media que dan los observadores (\textit{Mean Opinion Score}, MOS)~\cite{Zhang_2025_TOMM}. Estos métodos se agrupan según la información de referencia que necesitan. Los de referencia completa (FR-IQA) comparan la imagen con una versión original sin degradar, como hace SSIM~\cite{Wang_2004_TIP}. Los de referencia reducida (RR-IQA) solo necesitan algunas características de esa original. Y los que no usan referencia (NR-IQA) trabajan únicamente con la imagen que se quiere evaluar, como BRISQUE~\cite{Mittal_2012_TIP}. En biometría casi nunca existe una imagen original con la que comparar, así que la FIQA es, en la práctica, un problema sin referencia.
 
-\paragraph{Calidad perceptual frente a utilidad biométrica.} En biometría, una imagen facial tiene buena calidad si ayuda al sistema a reconocer a la persona sin equivocarse~\cite{Schlett_2022_CSUR}. Esto no siempre coincide con lo que a una persona le parece una buena foto. Una imagen puede ser nítida y estar bien iluminada y, aun así, ser poco útil si la cara aparece de perfil o tapada en parte. Para comprobar si un método de calidad mide utilidad, se suele observar cómo baja el error del reconocedor al descartar las imágenes que el método considera peores. Si el error baja deprisa, el método está acertando.
+\paragraph{Calidad perceptual frente a utilidad biométrica.} En biometría, una imagen facial tiene buena calidad si ayuda al sistema a reconocer a la persona sin equivocarse~\cite{Schlett_2022_CSUR}. Esto no siempre coincide con lo que a una persona le parece una buena foto. Una imagen puede ser nítida y estar bien iluminada y, aun así, ser poco útil si la cara aparece de perfil o tapada en parte. Para comprobar si un método de calidad mide utilidad, se suele observar cómo baja el error del reconocedor al descartar las imágenes que el método considera peores. Si el error baja deprisa, el método está acertando. La figura~\ref{fig:evr} lo ilustra con una curva de error frente a rechazo (\textit{Error-versus-Reject}, EvR). Para resumir la curva en un número se calcula el área que queda bajo ella hasta un porcentaje de descarte dado (pAUC), y cuanto menor es, mejor.
+
+\begin{figure}[htbp]
+\centering
+\input{figuras/curva-evr}
+\caption{Esquema de una curva EvR. Es una ilustración y no representa datos reales de ningún método.}
+\label{fig:evr}
+\end{figure}
 
 Hay trabajos que también se presentan como FIQA pero que miden calidad perceptual. Es el caso de DSL-FIQA~\cite{Chen_2024_CVPR}, un modelo basado en transformers que predice el MOS de retratos y que se fija especialmente en zonas de la cara como los ojos y la boca. Está pensado para tareas como la restauración de imágenes, y sus propios autores separan esta evaluación de la reconocibilidad de la cara. El VQualA 2025 FIQA Challenge~\cite{Ma_2025_ICCVW} sigue la misma línea perceptual.
 
