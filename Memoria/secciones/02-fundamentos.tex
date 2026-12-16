@@ -26,7 +26,14 @@ Este último escenario presenta una especial dificultad, dado que el sistema deb
 
 El escenario NR-IQA resulta especialmente relevante para la evaluación de la calidad biométrica facial, puesto que, en condiciones reales de captura, generalmente no se dispone de una imagen de referencia libre de degradaciones~\cite{Schlett_2022_CSUR}.
 
-\paragraph{Calidad perceptual frente a utilidad biométrica.} En biometría, una imagen facial tiene buena calidad si ayuda al sistema a reconocer a la persona sin equivocarse~\cite{Schlett_2022_CSUR}. Esto no siempre coincide con lo que a una persona le parece una buena foto. Una imagen puede ser nítida y estar bien iluminada y, aun así, ser poco útil si la cara aparece de perfil o tapada en parte. Para comprobar si un método de calidad mide utilidad, se suele observar cómo baja el error del reconocedor al descartar las imágenes que el método considera peores. Si el error baja deprisa, el método está acertando.
+\paragraph{Calidad perceptual frente a utilidad biométrica.} En biometría, una imagen facial tiene buena calidad si ayuda al sistema a reconocer a la persona sin equivocarse~\cite{Schlett_2022_CSUR}. Esto no siempre coincide con lo que a una persona le parece una buena foto. Una imagen puede ser nítida y estar bien iluminada y, aun así, ser poco útil si la cara aparece de perfil o tapada en parte. Para comprobar si un método de calidad mide utilidad, se suele observar cómo baja el error del reconocedor al descartar las imágenes que el método considera peores. Si el error baja deprisa, el método está acertando. La figura~\ref{fig:evr} lo ilustra con una curva de error frente a rechazo (\textit{Error-versus-Reject}, EvR). Para resumir la curva en un número se calcula el área que queda bajo ella hasta un porcentaje de descarte dado (pAUC), y cuanto menor es, mejor.
+
+\begin{figure}[htbp]
+\centering
+\input{figuras/curva-evr}
+\caption{Esquema de una curva EvR. Es una ilustración y no representa datos reales de ningún método.}
+\label{fig:evr}
+\end{figure}
 
 Hay trabajos que también se presentan como FIQA pero que miden calidad perceptual. Es el caso de DSL-FIQA~\cite{Chen_2024_CVPR}, un modelo basado en transformers que predice el MOS de retratos y que se fija especialmente en zonas de la cara como los ojos y la boca. Está pensado para tareas como la restauración de imágenes, y sus propios autores separan esta evaluación de la reconocibilidad de la cara. El VQualA 2025 FIQA Challenge~\cite{Ma_2025_ICCVW} sigue la misma línea perceptual.
 

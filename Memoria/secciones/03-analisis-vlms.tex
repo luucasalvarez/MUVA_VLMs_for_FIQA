@@ -12,6 +12,15 @@ La evaluación usa cuatro conjuntos de datos con papeles distintos: LFW~\cite{Hu
 
 \paragraph{Sistemas híbridos.} FaceOracle~\cite{Kabbani_2024_ECCVW} sigue el camino contrario. Es un asistente conversacional para revisar fotos de documentos de identidad en el que el modelo de lenguaje no estima la calidad. Cuando el usuario pregunta, el asistente llama a los algoritmos de OFIQ, la implementación de referencia de la norma ISO/IEC 29794-5~\cite{ISO_29794_5}, y redacta la respuesta a partir de lo que devuelven. Para justificar lo que dice, consulta una base documental con los estándares de la ICAO y de ISO, artículos científicos y normativa interna, una técnica conocida como generación aumentada por recuperación (\textit{Retrieval-Augmented Generation}, RAG). Así puede citar el documento, la página y el párrafo en que se apoya. La prueba de concepto usa gpt-3.5-turbo, aunque los autores recomiendan un modelo privado o abierto para no enviar caras a servicios externos.
 
+La figura~\ref{fig:esquema} resume la diferencia entre los dos enfoques: en el primero, el VLM hace todo el trabajo; en el segundo, el modelo de lenguaje solo redacta lo que miden otras herramientas.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\linewidth}{!}{\input{figuras/esquema-enfoques}}
+\caption{Dos formas de usar un modelo de lenguaje para la calidad facial: (a) estimación directa con un VLM generalista~\cite{Saritas_2026_FG} y (b) sistema híbrido con algoritmos normalizados~\cite{Kabbani_2024_ECCVW}.}
+\label{fig:esquema}
+\end{figure}
+
 La figura~\ref{fig:faceoracle} muestra con un ejemplo del propio artículo qué cambia con este enfoque. Se pide valorar de 0 a 100 la neutralidad de la expresión y el fondo de una foto en la que la persona sonríe sobre un fondo de luces desenfocadas. ChatGPT (GPT-4 Turbo) considera la sonrisa natural y el fondo atractivo, y les da unos 90 y 85 puntos. FaceOracle, que se apoya en OFIQ, indica que la sonrisa y el fondo no uniforme incumplen los requisitos de la ICAO y los puntúa con 59 y 61. El modelo generalista juzga la foto por su aspecto; el sistema híbrido, por lo que exige la norma.
 
 \begin{figure}[htbp]

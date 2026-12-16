@@ -1,0 +1,34 @@
+% Esquema comparativo: VLM generalista en zero-shot frente a sistema híbrido.
+\begin{tikzpicture}[
+  caja/.style={draw, rounded corners=2pt, align=center, font=\footnotesize, text width=2.35cm, minimum height=10mm, inner sep=3pt},
+  entrada/.style={caja, fill=gray!12},
+  vlm/.style={caja, fill=blue!12},
+  herr/.style={caja, fill=orange!15},
+  salida/.style={caja, fill=green!12},
+  flecha/.style={-{Stealth[length=2mm]}, thick},
+  titulo/.style={font=\footnotesize\bfseries, anchor=west}
+]
+% (a) VLM generalista
+\node[titulo] at (-1.3,1.9) {(a) VLM generalista en \textit{zero-shot}};
+\node[entrada] (a1) at (0,0) {Imagen facial};
+\node[vlm]     (a2) at (3.7,0) {VLM\\ (p.\,ej. Qwen)};
+\node[salida, text width=3.6cm] (a3) at (7.9,0) {Puntuación, etiquetas de degradación y texto};
+\node[entrada] (ap) at (3.7,1.25) {Prompt};
+\draw[flecha] (a1) -- (a2);
+\draw[flecha] (ap) -- (a2);
+\draw[flecha] (a2) -- (a3);
+
+% (b) Sistema híbrido
+\node[titulo] at (-1.3,-1.9) {(b) Sistema híbrido (FaceOracle)};
+\node[entrada] (b1) at (0,-4) {Imagen facial};
+\node[herr]    (b2) at (3.4,-4) {Algoritmos normalizados (OFIQ)};
+\node[herr]    (b3) at (6.8,-4) {Valores de calidad medidos};
+\node[vlm]     (b4) at (10.2,-4) {Modelo de lenguaje};
+\node[salida]  (b5) at (13.6,-4) {Explicación con cita a la norma};
+\node[herr]    (bs) at (10.2,-2.65) {Estándares (ICAO, ISO) vía RAG};
+\draw[flecha] (b1) -- (b2);
+\draw[flecha] (b2) -- (b3);
+\draw[flecha] (b3) -- (b4);
+\draw[flecha] (b4) -- (b5);
+\draw[flecha] (bs) -- (b4);
+\end{tikzpicture}
