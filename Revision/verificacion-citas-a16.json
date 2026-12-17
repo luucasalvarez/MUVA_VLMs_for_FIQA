@@ -1,0 +1,1252 @@
+{
+  "date": "2026-12-16",
+  "scope": "Revisión manual de los pasajes pertinentes de todas las citas, identificación bibliográfica y contraste de cifras; no declaración de lectura íntegra de cada página de todas las publicaciones.",
+  "counts": {
+    "bibliographic_entries": 32,
+    "cited_keys": 28,
+    "uncited_entries": 4,
+    "cited_fulltext_available_and_relevant_passages_reviewed": 25,
+    "cited_partial_access": 3
+  },
+  "entries": [
+    {
+      "key": "Hsu_2006_BCC",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 6,
+          "text": "Por ello, surge la necesidad de establecer una medida de calidad de imagen centrada en su utilidad para el reconocimiento facial, más allá de la fidelidad de la propia imagen. Un antecedente temprano es el trabajo de Hsu et al. (2006), \\textit{Quality Assessment of Facial Images}~\\cite{Hsu_2006_BCC}, que combina 27 medidas de calidad diseñadas manualmente mediante distintos mecanismos de fusión, entre ellos una red neuronal, y las relaciona con el rendimiento del reconocimiento facial. Este trabajo constituye uno de los antecedentes de la evaluación de calidad orientada a la utilidad biométrica~\\cite{Schlett_2022_CSUR}."
+        }
+      ],
+      "source_url": "https://pdfs.semanticscholar.org/0867/60e36698e38be54a86a0b9fac93748a11049.pdf",
+      "consulted_version": "Presentación de los autores; contraste secundario con Schlett, p. 17. No se obtuvo el artículo completo.",
+      "manually_checked_passages": "PDF de diapositivas, pp. 6–7 (diapositivas 11–14); Schlett, p. 17.",
+      "assessment": "La presentación confirma la fusión de medidas y su relación con puntuaciones genuinas; Schlett confirma los 27 factores y la red neuronal. La afirmación tiene respaldo, pero el número de factores se ha verificado mediante una fuente secundaria, no directamente en el artículo.",
+      "access": "parcial",
+      "pdf_sha256": "f640dc07893dfb58fb163ba5e106a15ca1892e8c8a12c40a24df8c4c8db8eb34"
+    },
+    {
+      "key": "Saritas_2026_FG",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 4,
+          "text": "En un sistema de reconocimiento facial, no todas las imágenes son igual de útiles. Las fotos de baja calidad, ya sea por desenfoque, mala iluminación u otros factores, pueden aumentar de forma notable la tasa de falso rechazo, es decir, que el sistema no reconozca a una persona que sí es quien dice ser~\\cite{Saritas_2026_FG}. Por eso la evaluación de calidad facial se ha convertido en un paso previo habitual en estos sistemas~\\cite{Schlett_2022_CSUR}. En el caso de los documentos de identidad, conviene distinguir los requisitos de captura y presentación establecidos por la autoridad emisora, apoyados en especificaciones como las de la Organización de Aviación Civil Internacional (ICAO), de las medidas de calidad definidas en normas como ISO/IEC 29794-5~\\cite{Kabbani_2024_ECCVW,ISO_29794_5}. Estas medidas aportan información sobre la imagen, pero su utilidad biométrica debe evaluarse mediante el rendimiento del sistema de reconocimiento considerado~\\cite{Schlett_2022_CSUR}."
+        },
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 10,
+          "text": "Los métodos FIQA más avanzados se apoyan en señales del propio reconocedor facial y se correlacionan bien con la utilidad biométrica, pero devuelven solo una puntuación. Esa falta de transparencia limita su uso cuando hay una persona en el proceso, como en el control automático de fronteras, donde hace falta un consejo que se pueda aplicar, del tipo <<acérquese a la cámara>>~\\cite{Saritas_2026_FG}. Los modelos de visión-lenguaje abren una posible salida. Pueden describir una imagen en lenguaje natural y ya se usan para razonar sobre la calidad de imágenes en general y para generar explicaciones en tareas faciales como el reconocimiento de atributos~\\cite{Saritas_2026_FG}. Queda abierta, sin embargo, una pregunta: si ese razonamiento visual coincide con lo que necesita la biometría, que es la utilidad y no el aspecto de la imagen~\\cite{Saritas_2026_FG}."
+        },
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 10,
+          "text": "Los métodos FIQA más avanzados se apoyan en señales del propio reconocedor facial y se correlacionan bien con la utilidad biométrica, pero devuelven solo una puntuación. Esa falta de transparencia limita su uso cuando hay una persona en el proceso, como en el control automático de fronteras, donde hace falta un consejo que se pueda aplicar, del tipo <<acérquese a la cámara>>~\\cite{Saritas_2026_FG}. Los modelos de visión-lenguaje abren una posible salida. Pueden describir una imagen en lenguaje natural y ya se usan para razonar sobre la calidad de imágenes en general y para generar explicaciones en tareas faciales como el reconocimiento de atributos~\\cite{Saritas_2026_FG}. Queda abierta, sin embargo, una pregunta: si ese razonamiento visual coincide con lo que necesita la biometría, que es la utilidad y no el aspecto de la imagen~\\cite{Saritas_2026_FG}."
+        },
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 10,
+          "text": "Los métodos FIQA más avanzados se apoyan en señales del propio reconocedor facial y se correlacionan bien con la utilidad biométrica, pero devuelven solo una puntuación. Esa falta de transparencia limita su uso cuando hay una persona en el proceso, como en el control automático de fronteras, donde hace falta un consejo que se pueda aplicar, del tipo <<acérquese a la cámara>>~\\cite{Saritas_2026_FG}. Los modelos de visión-lenguaje abren una posible salida. Pueden describir una imagen en lenguaje natural y ya se usan para razonar sobre la calidad de imágenes en general y para generar explicaciones en tareas faciales como el reconocimiento de atributos~\\cite{Saritas_2026_FG}. Queda abierta, sin embargo, una pregunta: si ese razonamiento visual coincide con lo que necesita la biometría, que es la utilidad y no el aspecto de la imagen~\\cite{Saritas_2026_FG}."
+        },
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 26,
+          "text": "El trabajo adopta una revisión narrativa de la literatura que toma como punto de partida el artículo \\textit{Employing Vision-Language Models for Face Image Quality Assessment}, de Sarıtaş et al.~\\cite{Saritas_2026_FG}. A partir de este artículo, la revisión ha consistido en buscar trabajos fundamentales en tres ámbitos: la evaluación de calidad biométrica facial (FIQA), los modelos de visión-lenguaje (VLMs) y la explicabilidad de sus resultados. El análisis se apoya en los resultados publicados por los autores de los trabajos revisados."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 53,
+          "text": "Estos métodos funcionan bien, pero se comportan como cajas negras: devuelven una puntuación sin decir qué ha fallado ni cómo corregirlo~\\cite{Saritas_2026_FG}. En un control de fronteras o al hacerse la foto del pasaporte, con la persona delante de la cámara, eso es un problema práctico, porque el sistema no puede pedirle que se acerque o que mire de frente si no sabe cuál es la causa. Schlett et al.~\\cite{Schlett_2022_CSUR} ya señalaban como reto que la FIQA estime la utilidad y, a la vez, explique por qué una imagen es mala. Esta es la principal motivación para probar con VLMs."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 7,
+          "text": "\\paragraph{VLMs generalistas en \\textit{zero-shot}.} El trabajo más completo hasta la fecha es el de Sarıtaş et al.~\\cite{Saritas_2026_FG}. Su pregunta es si un VLM generalista, sin ningún entrenamiento adicional, puede estimar la calidad de una cara de forma útil para el reconocimiento. Prueban siete modelos abiertos de las familias Qwen, Gemma, Idefics y Phi, con tamaños entre 4.000 y 72.000 millones de parámetros, y los comparan con cuatro métodos FIQA especializados: eDifFIQA, FaceQAN, SDD-FIQA y ViT-FIQA."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 20,
+          "text": "\\caption{Dos formas de usar un modelo de lenguaje para la calidad facial: (a) estimación directa con un VLM generalista~\\cite{Saritas_2026_FG} y (b) sistema híbrido con algoritmos normalizados~\\cite{Kabbani_2024_ECCVW}.}"
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 43,
+          "text": "& Sarıtaş et al.~\\cite{Saritas_2026_FG} & FaceOracle~\\cite{Kabbani_2024_ECCVW} & DSL-FIQA~\\cite{Chen_2024_CVPR} \\\\"
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 63,
+          "text": "La evidencia no cubre por igual todos los factores de calidad. La prueba sintética de Sarıtaş et al. evalúa desenfoque, ruido, resolución, compresión e iluminación; SCFace aporta evidencia sobre condiciones de captura a distintas distancias, pero estos análisis no validan por separado explicaciones de pose y oclusión~\\cite{Saritas_2026_FG}. CLIB-FIQA incorpora pose, oclusión e iluminación, junto con otros atributos, durante el entrenamiento, lo que no equivale a demostrar que genere explicaciones textuales fieles sobre ellos~\\cite{Ou_2024_CVPR}. Conviene distinguir, por tanto, entre utilizar un factor para aprender calidad, detectarlo y explicar correctamente su efecto."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 75,
+          "text": "\\paragraph{Calidad alta frente a muy alta.} Entre sus limitaciones, los autores señalan que a los VLMs les cuesta distinguir de forma fiable una imagen de calidad alta de otra de calidad muy alta~\\cite{Saritas_2026_FG}. A nuestro juicio, esto pesa en aplicaciones como la expedición de documentos, donde casi todas las fotos son buenas y lo que interesa es separar las aceptables de las mejores."
+        }
+      ],
+      "source_url": "https://lmi.fe.uni-lj.si/wp-content/uploads/2026/04/VLM_FIQA_FG26__camera_ready__compressed.pdf",
+      "consulted_version": "Manuscrito completo de los autores, camera-ready de 9 páginas; metadatos de la edición IEEE de 10 páginas.",
+      "manually_checked_passages": "Introducción; secciones III–V; tablas I–V; figuras 3–6; pp. 1–7 del PDF consultado.",
+      "assessment": "Comprobados siete modelos, cuatro baselines, cuatro datasets, tres reconocedores, FMR, prompts, distancias, latencia y cifras de detección. Tabla I: 0,00624 frente a 0,00622 al 10 %; al 20 % Qwen72B queda por delante de ViT-FIQA, FaceQAN y eDifFIQA. La afirmación general de superioridad necesita ceñirse a esos cortes. Consistencia de 32B se estudia frente a 7B, no frente a 72B. Véanse incidencias R02 y R04.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "ea38a3cabfeb8f2b12c8cfd628dc56177e5914cd481d59f3ed2b3554362a1384"
+    },
+    {
+      "key": "EstradaReal_2026_IWBF",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 33,
+          "text": "En la misma línea, Estrada-Real et al.~\\cite{EstradaReal_2026_IWBF} estudian si los VLMs recientes detectan defectos de calidad facial, los traducen a recomendaciones comprensibles y coinciden con las medidas FIQA establecidas. No hemos tenido acceso al texto completo, así que aquí solo lo citamos como trabajo relacionado."
+        }
+      ],
+      "source_url": "https://orbit.dtu.dk/en/publications/exploring-capabilities-of-vision-language-models-to-perform-expla/",
+      "consulted_version": "Resumen y ficha bibliográfica institucional de DTU. Sin acceso al texto completo.",
+      "manually_checked_passages": "Resumen público y metadatos de publicación.",
+      "assessment": "El resumen respalda estudiar detección de defectos, feedback comprensible y consistencia con FIQA. La memoria ya avisa de la falta de texto completo y no atribuye cifras ni conclusiones experimentales. No se certifica el resto del artículo.",
+      "access": "parcial",
+      "pdf_sha256": null
+    },
+    {
+      "key": "Kabbani_2024_ECCVW",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 4,
+          "text": "En un sistema de reconocimiento facial, no todas las imágenes son igual de útiles. Las fotos de baja calidad, ya sea por desenfoque, mala iluminación u otros factores, pueden aumentar de forma notable la tasa de falso rechazo, es decir, que el sistema no reconozca a una persona que sí es quien dice ser~\\cite{Saritas_2026_FG}. Por eso la evaluación de calidad facial se ha convertido en un paso previo habitual en estos sistemas~\\cite{Schlett_2022_CSUR}. En el caso de los documentos de identidad, conviene distinguir los requisitos de captura y presentación establecidos por la autoridad emisora, apoyados en especificaciones como las de la Organización de Aviación Civil Internacional (ICAO), de las medidas de calidad definidas en normas como ISO/IEC 29794-5~\\cite{Kabbani_2024_ECCVW,ISO_29794_5}. Estas medidas aportan información sobre la imagen, pero su utilidad biométrica debe evaluarse mediante el rendimiento del sistema de reconocimiento considerado~\\cite{Schlett_2022_CSUR}."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 13,
+          "text": "\\paragraph{Sistemas híbridos.} FaceOracle~\\cite{Kabbani_2024_ECCVW} sigue el camino contrario. Es un asistente conversacional para revisar fotos de documentos de identidad en el que el modelo de lenguaje no estima la calidad. Cuando el usuario pregunta, el asistente llama a los algoritmos de OFIQ, la implementación de referencia de la norma ISO/IEC 29794-5~\\cite{ISO_29794_5}, y redacta la respuesta a partir de lo que devuelven. Para justificar lo que dice, consulta una base documental con los estándares de la ICAO y de ISO, artículos científicos y normativa interna, una técnica conocida como generación aumentada por recuperación (\\textit{Retrieval-Augmented Generation}, RAG). Así puede citar el documento, la página y el párrafo en que se apoya. La prueba de concepto usa gpt-3.5-turbo, aunque los autores recomiendan un modelo privado o abierto para no enviar caras a servicios externos."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 20,
+          "text": "\\caption{Dos formas de usar un modelo de lenguaje para la calidad facial: (a) estimación directa con un VLM generalista~\\cite{Saritas_2026_FG} y (b) sistema híbrido con algoritmos normalizados~\\cite{Kabbani_2024_ECCVW}.}"
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 29,
+          "text": "\\caption{Respuestas de ChatGPT (a) y de FaceOracle (b) a la misma petición sobre una imagen del conjunto FRLL. Figura tomada de Kabbani et al.~\\cite{Kabbani_2024_ECCVW}.}"
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 43,
+          "text": "& Sarıtaş et al.~\\cite{Saritas_2026_FG} & FaceOracle~\\cite{Kabbani_2024_ECCVW} & DSL-FIQA~\\cite{Chen_2024_CVPR} \\\\"
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 79,
+          "text": "\\paragraph{FaceOracle.} En el caso híbrido, la evaluación mide sobre todo si el asistente elige la herramienta adecuada, cosa que hace en el 97\\,\\% de los casos, y si sus respuestas se parecen a las de referencia más que las de ChatGPT, lo que también ocurre. Hay que leer estos resultados con cuidado, y esta lectura es nuestra: las respuestas de referencia las calcula el mismo OFIQ que usa el asistente, así que se evalúa si llama a la herramienta correcta, no si la calidad que comunica es correcta. Además, no hay ningún estudio con usuarios. Las puntuaciones de los componentes OFIQ y su interpretación respecto de los requisitos de captura no acreditan por sí solas la validez administrativa de una fotografía ni su utilidad para cualquier reconocedor; esta última requiere una evaluación de reconocimiento específica~\\cite{Kabbani_2024_ECCVW,Schlett_2022_CSUR}."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/2501.07202",
+      "consulted_version": "Preprint completo arXiv:2501.07202v1; ficha editorial del capítulo publicado en 2025 en actas ECCV 2024.",
+      "manually_checked_passages": "Secciones 3–5; pp. 6–12; tabla 4 y figura 3 del preprint.",
+      "assessment": "Respaldados herramientas OFIQ, RAG, gpt-3.5-turbo y ejemplo de la figura 3 (90/85 frente a 59/61). La evaluación distingue 1000 preguntas sobre imágenes y 100 conceptuales: TSA=0,97 corresponde a herramientas y ARD=0,081 frente a 0,23 a respuestas conceptuales. El párrafo actual confunde estas referencias; A12 fue rechazado y no se cambia. Se corrige el año bibliográfico a 2025; la clave interna conserva 2024.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "96e9239dda568a8a81ee716b7a56f29d8f395eecd5a9fc2399dd7c82d7608293"
+    },
+    {
+      "key": "Chen_2024_CVPR",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 38,
+          "text": "Hay trabajos que también se presentan como FIQA pero que miden calidad perceptual. Es el caso de DSL-FIQA~\\cite{Chen_2024_CVPR}, un modelo basado en transformers que predice el MOS de retratos y que se fija especialmente en zonas de la cara como los ojos y la boca. Está pensado para tareas como la restauración de imágenes, y sus propios autores separan esta evaluación de la reconocibilidad de la cara. El VQualA 2025 FIQA Challenge~\\cite{Ma_2025_ICCVW} sigue la misma línea perceptual."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 43,
+          "text": "& Sarıtaş et al.~\\cite{Saritas_2026_FG} & FaceOracle~\\cite{Kabbani_2024_ECCVW} & DSL-FIQA~\\cite{Chen_2024_CVPR} \\\\"
+        }
+      ],
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Chen_DSL-FIQA_Assessing_Facial_Image_Quality_via_Dual-Set_Degradation_Learning_and_CVPR_2024_paper.pdf",
+      "consulted_version": "Versión abierta CVF completa.",
+      "manually_checked_passages": "Resumen e introducción; sección 2.1, pp. 2931–2932.",
+      "assessment": "Respalda calidad perceptual, MOS, transformers y atención guiada por landmarks de ojos y boca. El artículo distingue expresamente GFIQA de calidad biométrica. Su uso como contrapunto perceptual en texto y tabla es adecuado.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "9b3b147ceebbefde80076165a0846e09de56975f96a77ecb9a53d51e64d1e745"
+    },
+    {
+      "key": "Zhang_2025_TOMM",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 15,
+          "text": "Existen dos enfoques principales para evaluar la calidad de una imagen: la evaluación subjetiva, basada en las valoraciones de observadores humanos, que resulta habitualmente costosa y difícil de escalar, y la evaluación objetiva, basada en métodos automáticos de análisis de imágenes. Las valoraciones subjetivas suelen resumirse mediante la puntuación media de opinión (\\textit{Mean Opinion Score}, MOS)~\\cite{Zhang_2025_TOMM}."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 18,
+          "text": "Dentro de la evaluación objetiva, y en función de la información de referencia disponible, se distinguen tres categorías~\\cite{Zhang_2025_TOMM}:"
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 25,
+          "text": "Este último escenario presenta una especial dificultad, dado que el sistema debe identificar las degradaciones y estimar su impacto sobre la calidad sin disponer de una referencia con la que establecer una comparación. Los métodos basados en aprendizaje profundo han adquirido especial relevancia en este ámbito gracias a su capacidad para aprender representaciones relacionadas con la calidad de las imágenes~\\cite{Zhang_2025_TOMM}."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 73,
+          "text": "El survey de Zhang et al.~\\cite{Zhang_2025_TOMM} ofrece una clasificación útil de los trabajos que usan grandes modelos para evaluar calidad. Por un lado está la evaluación mediante prompts: se le pide al modelo que valore la imagen, a veces describiéndola antes de puntuarla, o que compare varias imágenes. Por otro está la evaluación basada en características, que incluye los métodos construidos sobre CLIP, los modelos multimodales usados en \\textit{zero-shot} y los modelos ajustados específicamente para calidad, como Q-Align~\\cite{Wu_2024_ICML} o DepictQA~\\cite{You_2024_ECCV}."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 92,
+          "text": "Estas líneas coinciden en parte con las que propone el survey de Zhang et al.~\\cite{Zhang_2025_TOMM} para la evaluación de calidad con grandes modelos en general: bancos de prueba más detallados y aceptados por toda la comunidad, una integración más profunda entre texto, imagen, vídeo y audio, y más atención a la ética y a los sesgos de los modelos y de sus datos de entrenamiento. El mismo survey apunta una dificultad de fondo: estos modelos responden con texto, que puede ser ambiguo, mientras que muchas tareas necesitan una puntuación precisa. Algunos trabajos, como Q-Bench, la resuelven convirtiendo en puntuación la probabilidad de que el modelo responda ``good'' o ``poor''."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/2409.00031",
+      "consulted_version": "Preprint completo arXiv:2409.00031v1, 2024, 28 páginas. Metadatos de la publicación TOMM de 2025, 31 páginas, verificados por separado.",
+      "manually_checked_passages": "Secciones 2 y 4–5; tabla 4; pp. 3–5 y 11–16 del preprint.",
+      "assessment": "Tabla 4 respalda aproximadamente 0,6 para Emu2-Chat y 0,35/0,37 para CLIP. La taxonomía de enfoques y las tres perspectivas futuras coinciden con el texto. Las menciones a retratos son perceptuales. El preprint no desarrolla la clasificación FR/RR/NR como definición en el pasaje invocado: conviene añadir una referencia directa, como Wang 2004. No se atribuye lectura a la edición final de 31 páginas ni se certifica una ausencia absoluta de FIQA en ella.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "cc417727d31b67e8924ad0f1979012d5dd504672158ae66c80cecba60cca6dc8"
+    },
+    {
+      "key": "Schlett_2022_CSUR",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 4,
+          "text": "En un sistema de reconocimiento facial, no todas las imágenes son igual de útiles. Las fotos de baja calidad, ya sea por desenfoque, mala iluminación u otros factores, pueden aumentar de forma notable la tasa de falso rechazo, es decir, que el sistema no reconozca a una persona que sí es quien dice ser~\\cite{Saritas_2026_FG}. Por eso la evaluación de calidad facial se ha convertido en un paso previo habitual en estos sistemas~\\cite{Schlett_2022_CSUR}. En el caso de los documentos de identidad, conviene distinguir los requisitos de captura y presentación establecidos por la autoridad emisora, apoyados en especificaciones como las de la Organización de Aviación Civil Internacional (ICAO), de las medidas de calidad definidas en normas como ISO/IEC 29794-5~\\cite{Kabbani_2024_ECCVW,ISO_29794_5}. Estas medidas aportan información sobre la imagen, pero su utilidad biométrica debe evaluarse mediante el rendimiento del sistema de reconocimiento considerado~\\cite{Schlett_2022_CSUR}."
+        },
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 4,
+          "text": "En un sistema de reconocimiento facial, no todas las imágenes son igual de útiles. Las fotos de baja calidad, ya sea por desenfoque, mala iluminación u otros factores, pueden aumentar de forma notable la tasa de falso rechazo, es decir, que el sistema no reconozca a una persona que sí es quien dice ser~\\cite{Saritas_2026_FG}. Por eso la evaluación de calidad facial se ha convertido en un paso previo habitual en estos sistemas~\\cite{Schlett_2022_CSUR}. En el caso de los documentos de identidad, conviene distinguir los requisitos de captura y presentación establecidos por la autoridad emisora, apoyados en especificaciones como las de la Organización de Aviación Civil Internacional (ICAO), de las medidas de calidad definidas en normas como ISO/IEC 29794-5~\\cite{Kabbani_2024_ECCVW,ISO_29794_5}. Estas medidas aportan información sobre la imagen, pero su utilidad biométrica debe evaluarse mediante el rendimiento del sistema de reconocimiento considerado~\\cite{Schlett_2022_CSUR}."
+        },
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 6,
+          "text": "Por ello, surge la necesidad de establecer una medida de calidad de imagen centrada en su utilidad para el reconocimiento facial, más allá de la fidelidad de la propia imagen. Un antecedente temprano es el trabajo de Hsu et al. (2006), \\textit{Quality Assessment of Facial Images}~\\cite{Hsu_2006_BCC}, que combina 27 medidas de calidad diseñadas manualmente mediante distintos mecanismos de fusión, entre ellos una red neuronal, y las relaciona con el rendimiento del reconocimiento facial. Este trabajo constituye uno de los antecedentes de la evaluación de calidad orientada a la utilidad biométrica~\\cite{Schlett_2022_CSUR}."
+        },
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 8,
+          "text": "Conviene distinguir dos ideas de calidad. La calidad perceptual se refiere a cómo ve la imagen una persona. La utilidad biométrica, que es la que interesa aquí, se refiere a cuánto ayuda la imagen a que el sistema reconozca correctamente a quien aparece en ella~\\cite{Schlett_2022_CSUR}. Las dos suelen ir de la mano, pero no siempre coinciden."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 12,
+          "text": "\\item \\textbf{Calidad funcional:} grado de utilidad de una imagen para la realización de una tarea específica. Dentro de esta perspectiva se enmarca la evaluación de la calidad biométrica facial (\\textit{Face Image Quality Assessment}, FIQA)~\\cite{Schlett_2022_CSUR}."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 27,
+          "text": "El escenario NR-IQA resulta especialmente relevante para la evaluación de la calidad biométrica facial, puesto que, en condiciones reales de captura, generalmente no se dispone de una imagen de referencia libre de degradaciones. La ausencia de esa referencia describe la información disponible para evaluar la imagen, pero no determina si el objetivo es estimar su calidad perceptual o su utilidad biométrica~\\cite{Schlett_2022_CSUR}."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 29,
+          "text": "\\paragraph{Calidad perceptual frente a utilidad biométrica.} En biometría, una imagen facial tiene buena calidad si ayuda al sistema a reconocer a la persona sin equivocarse~\\cite{Schlett_2022_CSUR}. Esto no siempre coincide con lo que a una persona le parece una buena foto. Una imagen puede ser nítida y estar bien iluminada y, aun así, ser poco útil si la cara aparece de perfil o tapada en parte. Para comprobar si un método de calidad mide utilidad, se suele observar cómo baja el error del reconocedor al descartar las imágenes que el método considera peores. Si el error baja deprisa, el método está acertando. La figura~\\ref{fig:evr} lo ilustra con una curva de error frente a rechazo (\\textit{Error-versus-Reject}, EvR). Para resumir la curva en un número se calcula el área que queda bajo ella hasta un porcentaje de descarte dado (pAUC), y cuanto menor es, mejor."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 53,
+          "text": "Estos métodos funcionan bien, pero se comportan como cajas negras: devuelven una puntuación sin decir qué ha fallado ni cómo corregirlo~\\cite{Saritas_2026_FG}. En un control de fronteras o al hacerse la foto del pasaporte, con la persona delante de la cámara, eso es un problema práctico, porque el sistema no puede pedirle que se acerque o que mire de frente si no sabe cuál es la causa. Schlett et al.~\\cite{Schlett_2022_CSUR} ya señalaban como reto que la FIQA estime la utilidad y, a la vez, explique por qué una imagen es mala. Esta es la principal motivación para probar con VLMs."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 79,
+          "text": "\\paragraph{FaceOracle.} En el caso híbrido, la evaluación mide sobre todo si el asistente elige la herramienta adecuada, cosa que hace en el 97\\,\\% de los casos, y si sus respuestas se parecen a las de referencia más que las de ChatGPT, lo que también ocurre. Hay que leer estos resultados con cuidado, y esta lectura es nuestra: las respuestas de referencia las calcula el mismo OFIQ que usa el asistente, así que se evalúa si llama a la herramienta correcta, no si la calidad que comunica es correcta. Además, no hay ningún estudio con usuarios. Las puntuaciones de los componentes OFIQ y su interpretación respecto de los requisitos de captura no acreditan por sí solas la validez administrativa de una fotografía ni su utilidad para cualquier reconocedor; esta última requiere una evaluación de reconocimiento específica~\\cite{Kabbani_2024_ECCVW,Schlett_2022_CSUR}."
+        }
+      ],
+      "source_url": "https://biometrics.eps.uam.es/fierrez/files/2022_CSUR_FaceQsurvey_Torsten.pdf",
+      "consulted_version": "Artículo completo con maquetación y referencia ACM.",
+      "manually_checked_passages": "Secciones 2.1–2.3, 5.1 y 6.2; pp. 3–6, 17, 33–35 y 39.",
+      "assessment": "Respalda calidad como utilidad, diferencia frente a percepción, evaluación mediante rechazo y necesidad de feedback interpretable. El apartado histórico de la p. 17 confirma 27 factores de Hsu y fusión mediante red neuronal. Define calidad respecto del sistema y distingue referencia biométrica de referencia IQA.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "2c99f45eb0513bb22445dae423108c40f1748eaa7c6b20ae8442085ab2cc2d8e"
+    },
+    {
+      "key": "Ou_2024_CVPR",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 12,
+          "text": "Además, el aprovechamiento de su espacio de características permite estudiar relaciones más complejas entre las propiedades visuales de las imágenes y su utilidad biométrica, como ilustra la adaptación de CLIP a FIQA mediante el aprendizaje conjunto de calidad y atributos visuales~\\cite{Ou_2024_CVPR}."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 76,
+          "text": "Los métodos FIQA basados en el aprendizaje supervisado mediante puntuaciones de calidad derivadas de modelos de reconocimiento facial pueden verse afectados por la escasa variabilidad intraclase de determinadas identidades, lo que puede provocar una sobreestimación de la calidad de sus imágenes~\\cite{Ou_2024_CVPR}."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 78,
+          "text": "Para abordar esta limitación, CLIB-FIQA (Ou et al., 2024)~\\cite{Ou_2024_CVPR} propone representar la calidad biométrica mediante cinco niveles ordinales e incorporar cinco factores objetivos de calidad: desenfoque, pose, expresión facial, oclusión e iluminación. Mediante una arquitectura basada en CLIP y una función de pérdida conjunta, el modelo aprende simultáneamente ambas fuentes de información. Posteriormente, obtiene dos distribuciones de calidad, una aprendida a partir de la supervisión biométrica y otra derivada de los factores visuales, cuya discrepancia se utiliza para obtener una medida de confianza que permite calibrar la supervisión durante el entrenamiento."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 80,
+          "text": "En cuanto a los resultados, los autores emplean curvas \\textit{Error Versus Reject Characteristics} (EVRC), que muestran la FNMR al descartar progresivamente imágenes de menor calidad estimada, para una FMR fijada. La evaluación utiliza ocho conjuntos de datos y tres reconocedores faciales: ArcFace, CosFace y AdaFace. CLIB-FIQA mejora los resultados de los métodos comparados en la mayoría de los escenarios, aunque no los supera en todos; por ejemplo, en LFW presenta un rendimiento comparable al de otros métodos. El estudio de ablación muestra que el aprendizaje de factores visuales mejora la adaptación de las representaciones de CLIP a FIQA y que la calibración de confianza aporta una mejora adicional en las configuraciones estudiadas~\\cite{Ou_2024_CVPR}."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 63,
+          "text": "La evidencia no cubre por igual todos los factores de calidad. La prueba sintética de Sarıtaş et al. evalúa desenfoque, ruido, resolución, compresión e iluminación; SCFace aporta evidencia sobre condiciones de captura a distintas distancias, pero estos análisis no validan por separado explicaciones de pose y oclusión~\\cite{Saritas_2026_FG}. CLIB-FIQA incorpora pose, oclusión e iluminación, junto con otros atributos, durante el entrenamiento, lo que no equivale a demostrar que genere explicaciones textuales fieles sobre ellos~\\cite{Ou_2024_CVPR}. Conviene distinguir, por tanto, entre utilizar un factor para aprender calidad, detectarlo y explicar correctamente su efecto."
+        }
+      ],
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ou_CLIB-FIQA_Face_Image_Quality_Assessment_with_Confidence_Calibration_CVPR_2024_paper.pdf",
+      "consulted_version": "Versión abierta CVF completa.",
+      "manually_checked_passages": "Introducción; secciones 3.1–3.3 y 4.1–4.2; tablas 1–4; pp. 1694–1701.",
+      "assessment": "Confirmados cinco niveles de calidad y cinco factores; los factores no tienen todos cinco categorías. Comprobados aprendizaje conjunto, distribuciones marginales, MLP de factores, divergencia Jensen–Shannon y calibración. Ocho datasets y tres reconocedores; resultados mayoritariamente mejores con excepciones. Tabla 4 respalda la aportación adicional de calibración. No prueba explicaciones textuales fieles.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "cba7c4bc8da3d19f2482b8ba9c394cd4b30be03d9df2d538d3dbd44c7131b64a"
+    },
+    {
+      "key": "Babnik_2022_ICPR",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 47,
+          "text": "FaceQAN~\\cite{Babnik_2022_ICPR} estima la calidad analizando los cambios en las representaciones faciales producidos por perturbaciones adversarias de la imagen. Se apoya en un reconocedor facial preentrenado y en sus gradientes, sin necesitar etiquetas de calidad ni entrenar un regresor adicional."
+        }
+      ],
+      "source_url": "https://lmi.fe.uni-lj.si/wp-content/uploads/2022/06/ICPR_2022___paper-17.pdf",
+      "consulted_version": "Manuscrito completo de los autores; metadatos de la edición IEEE.",
+      "manually_checked_passages": "Resumen y secciones II–III, pp. 1–3 del PDF.",
+      "assessment": "Respalda perturbaciones adversarias, estabilidad de embeddings y uso de un reconocedor y sus gradientes. No exige entrenamiento adicional ni etiquetas de calidad. La síntesis breve de 2.1 es adecuada.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "3d814fe8a0800924e1c89c8741b873a69165aaf8852fd6fbc57270e6f314dddd"
+    },
+    {
+      "key": "Babnik_2024_TBIOM",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 49,
+          "text": "eDifFIQA~\\cite{Babnik_2024_TBIOM} parte de DifFIQA, que utiliza procesos de difusión y reconstrucción para perturbar imágenes y medir su efecto sobre los \\textit{embeddings} de un reconocedor facial. Para reducir el coste de ese proceso iterativo, destila la información de calidad en un modelo de regresión y optimiza sus etiquetas utilizando también la posición relativa de las muestras en el espacio de representación del reconocedor."
+        }
+      ],
+      "source_url": "https://lmi.fe.uni-lj.si/wp-content/uploads/2024/03/TBIOM___DifFIQAv2.pdf",
+      "consulted_version": "Manuscrito completo de los autores, 16 páginas; revista y paginación final verificadas por DOI.",
+      "manually_checked_passages": "Resumen y sección 3, especialmente destilación y optimización de etiquetas, pp. 1–2 y 5–6.",
+      "assessment": "Confirma difusión/reconstrucción para perturbar imágenes y medir cambios de embeddings. eDifFIQA destila pseudoetiquetas en un regresor y las ajusta mediante posición respecto de los centroides de identidad. La cabecera de plantilla que dice 2015 no es la fecha del artículo.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "07123911aa0bf209aba0a8fbcf05394e98d5809387ac3d789f17c0d4a6d36d94"
+    },
+    {
+      "key": "Atzori_2025_ICCVW",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 51,
+          "text": "ViT-FIQA~\\cite{Atzori_2025_ICCVW} incorpora a un \\textit{Vision Transformer} de reconocimiento facial un token de calidad aprendible que reúne información de los parches de la imagen mediante autoatención. El modelo aprende conjuntamente las representaciones para reconocimiento y una puntuación escalar de utilidad biométrica, vinculando la estimación de calidad a la tarea de reconocimiento."
+        }
+      ],
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025W/CV4BIOM/papers/Atzori_ViT-FIQA_Assessing_Face_Image_Quality_using_Vision_Transformers_ICCVW_2025_paper.pdf",
+      "consulted_version": "Versión abierta CVF completa.",
+      "manually_checked_passages": "Resumen y metodología, pp. 5994–5996.",
+      "assessment": "Confirma token de calidad aprendible, autoatención sobre parches y aprendizaje conjunto con reconocimiento. El objetivo combina CosFace y regresión de calidad basada en CR-FIQ. La descripción de 2.1 es coherente. DOI y páginas 5994–6004 contrastados.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "d88f4fe80d67439c952e78886d91c1d5642f2c9e0b76c7b58188b346cc065ddf"
+    },
+    {
+      "key": "Wu_2024_ICML",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 73,
+          "text": "El survey de Zhang et al.~\\cite{Zhang_2025_TOMM} ofrece una clasificación útil de los trabajos que usan grandes modelos para evaluar calidad. Por un lado está la evaluación mediante prompts: se le pide al modelo que valore la imagen, a veces describiéndola antes de puntuarla, o que compare varias imágenes. Por otro está la evaluación basada en características, que incluye los métodos construidos sobre CLIP, los modelos multimodales usados en \\textit{zero-shot} y los modelos ajustados específicamente para calidad, como Q-Align~\\cite{Wu_2024_ICML} o DepictQA~\\cite{You_2024_ECCV}."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 83,
+          "text": "Q-Align~\\cite{Wu_2024_ICML} cambia el enfoque al utilizar la capacidad semántica de los modelos multimodales para aprender niveles de calidad definidos mediante categorías textuales, en lugar de entrenar directamente con puntuaciones numéricas. Durante la inferencia, las probabilidades de esos niveles se convierten en una puntuación numérica. Es un antecedente de interés para explorar el potencial de estas arquitecturas en la calidad biométrica facial; sin embargo, sus resultados de IQA se refieren a calidad perceptual y no permiten una comparación directa con métodos evaluados por su utilidad para el reconocimiento facial."
+        }
+      ],
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/wu24ah/wu24ah.pdf",
+      "consulted_version": "Artículo completo de PMLR.",
+      "manually_checked_passages": "Secciones 3.1–3.3, especialmente 3.2, pp. 4–5 del PDF.",
+      "assessment": "Confirma entrenamiento con niveles textuales y conversión a puntuación mediante softmax y media ponderada en inferencia. IQA se evalúa frente a opinión humana; no se presenta una evaluación de utilidad biométrica. Coincide con ambos usos en 2.3.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "d0cab9f2b2684242bb34f9044c834a027c2e63b9c03ae22e4e076cf8f7c43f1b"
+    },
+    {
+      "key": "You_2024_ECCV",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 73,
+          "text": "El survey de Zhang et al.~\\cite{Zhang_2025_TOMM} ofrece una clasificación útil de los trabajos que usan grandes modelos para evaluar calidad. Por un lado está la evaluación mediante prompts: se le pide al modelo que valore la imagen, a veces describiéndola antes de puntuarla, o que compare varias imágenes. Por otro está la evaluación basada en características, que incluye los métodos construidos sobre CLIP, los modelos multimodales usados en \\textit{zero-shot} y los modelos ajustados específicamente para calidad, como Q-Align~\\cite{Wu_2024_ICML} o DepictQA~\\cite{You_2024_ECCV}."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/2312.08962",
+      "consulted_version": "Preprint completo arXiv:2312.08962v3 con material adicional; metadatos del capítulo ECCV.",
+      "manually_checked_passages": "Resumen, introducción y descripción de tareas y entrenamiento, pp. 1–4.",
+      "assessment": "Confirma DepictQA como adaptación de MLLMs a evaluación de calidad con descripciones y comparaciones. Se usa solo como ejemplo de modelo adaptado; no se le atribuye FIQA biométrica ni rendimiento facial.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "60b5ace0f8a29667eaf213e3108bfecb3fd366f2089e1639e3c8daeb25827fe8"
+    },
+    {
+      "key": "Radford_2021_ICML",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 60,
+          "text": "\\item \\textbf{Arquitecturas contrastivas de doble codificador:} representadas por modelos como CLIP (\\textit{Contrastive Language-Image Pre-training})~\\cite{Radford_2021_ICML}, extraen de manera independiente las representaciones de texto e imagen y las proyectan sobre un espacio latente compartido. Mediante aprendizaje contrastivo, buscan maximizar la similitud entre los \\textit{embeddings} de pares correspondientes de imagen y texto, minimizando simultáneamente la similitud entre pares no correspondientes. Para ello, habitualmente se emplea la similitud coseno. Más adelante se estudiará cómo este enfoque puede resultar de utilidad en el contexto de FIQA, mediante métodos como CLIB-FIQA."
+        }
+      ],
+      "source_url": "https://proceedings.mlr.press/v139/radford21a/radford21a.pdf",
+      "consulted_version": "Artículo completo de PMLR.",
+      "manually_checked_passages": "Resumen, figura 1 y sección 2.2, pp. 1–3.",
+      "assessment": "Respalda codificadores independientes, espacio compartido, similitud coseno y objetivo contrastivo entre pares correspondientes y no correspondientes. Autoría completa de 12 autores contrastada con PMLR.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "2a4952960f350e50a3a4a847371b80b8aaa09ba82d1c2a8f6b30450e392a1fe4"
+    },
+    {
+      "key": "Liu_2023_NeurIPS",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 62,
+          "text": "\\item \\textbf{Arquitecturas multimodales generativas:} incorporan información visual a modelos de lenguaje capaces de generar respuestas en lenguaje natural. Para ello, emplean codificadores visuales que extraen las características de la imagen, cuyas representaciones se adaptan al espacio de entrada del modelo de lenguaje mediante un conector multimodal. Algunos ejemplos representativos son LLaVA~\\cite{Liu_2023_NeurIPS} y Qwen-VL~\\cite{Bai_2023_arXiv}."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/2304.08485",
+      "consulted_version": "Preprint completo arXiv:2304.08485v2; ficha NeurIPS y BibTeX editorial.",
+      "manually_checked_passages": "Resumen y sección 4.1, p. 4.",
+      "assessment": "La arquitectura usa un codificador visual CLIP y una proyección aprendible al espacio del LLM. Respalda el ejemplo de VLM generativo en 2.2. Se completan las páginas y el DOI de NeurIPS.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "dc8bace378a282ea78caa9b5959306202fbfa3b8cedaf8a66541a9af18f4d3bf"
+    },
+    {
+      "key": "Bai_2025_arXiv",
+      "cited": false,
+      "contexts": [],
+      "source_url": "https://arxiv.org/pdf/2502.13923",
+      "consulted_version": "Informe completo arXiv:2502.13923v1. Entrada no citada.",
+      "manually_checked_passages": "Portada, resumen y descripción general de arquitectura.",
+      "assessment": "Identidad del informe, año y autoría inicial contrastados. No hay afirmación de la memoria que comprobar bajo esta clave; se conserva como material de trabajo y no se fuerza su aparición en la bibliografía final.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "399a28f6ed79f4ece29cca93993fceb56fc304b1d779e49392aec05aff45aba5"
+    },
+    {
+      "key": "Chaubey_2026_WACV",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 69,
+          "text": "Conviene distinguir también entre VLMs generalistas, entrenados para entender imágenes de cualquier tipo, y modelos adaptados a caras, como Face-LLaVA~\\cite{Chaubey_2026_WACV} o FaceLLM~\\cite{Shahreza_2025_ICCVW}. Por último, un VLM no tiene por qué trabajar solo. En un sistema híbrido, un algoritmo especializado se encarga de medir y el modelo de lenguaje se encarga de explicar el resultado. Los dos enfoques, el VLM generalista en \\textit{zero-shot} y el sistema híbrido, se analizan en la sección~\\ref{sec:analisis}."
+        }
+      ],
+      "source_url": "https://openaccess.thecvf.com/content/WACV2026/papers/Chaubey_Face-LLaVA_Facial_Expression_and_Attribute_Understanding_through_Instruction_Tuning_WACV_2026_paper.pdf",
+      "consulted_version": "Artículo completo CVF.",
+      "manually_checked_passages": "Introducción y contribuciones, pp. 2648–2649.",
+      "assessment": "Confirma adaptación mediante datos de instrucciones faciales y arquitectura con información de landmarks. Respalda el único uso como ejemplo de modelo adaptado a caras. El texto no le atribuye evaluación FIQA.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "1e750ac2778db5a1934ed6553c8d3adb30a50e10e272c8d34dba75094fd70cd7"
+    },
+    {
+      "key": "Shahreza_2025_ICCVW",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 69,
+          "text": "Conviene distinguir también entre VLMs generalistas, entrenados para entender imágenes de cualquier tipo, y modelos adaptados a caras, como Face-LLaVA~\\cite{Chaubey_2026_WACV} o FaceLLM~\\cite{Shahreza_2025_ICCVW}. Por último, un VLM no tiene por qué trabajar solo. En un sistema híbrido, un algoritmo especializado se encarga de medir y el modelo de lenguaje se encarga de explicar el resultado. Los dos enfoques, el VLM generalista en \\textit{zero-shot} y el sistema híbrido, se analizan en la sección~\\ref{sec:analisis}."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/2507.10300",
+      "consulted_version": "Preprint completo arXiv:2507.10300v1; metadatos de IEEE.",
+      "manually_checked_passages": "Resumen e introducción, p. 1.",
+      "assessment": "Respalda FaceLLM como modelo entrenado para comprensión facial. Se corrige la paginación a 3736–3746 para la edición IEEE identificada por DOI; no se mezcla con la paginación CVF 3677–3687.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "5e7fe346551e5f0fc8020e23a811895eaf04c840a67ebbc6319f78f06cac99fc"
+    },
+    {
+      "key": "Narayan_2026_TBIOM",
+      "cited": false,
+      "contexts": [],
+      "source_url": "https://arxiv.org/pdf/2501.10360",
+      "consulted_version": "Preprint completo aceptado para TBIOM, arXiv:2501.10360v3, con suplemento. Entrada no citada.",
+      "manually_checked_passages": "Portada y resumen; metadatos de la revista.",
+      "assessment": "Identidad del benchmark confirmada; publicación final 8(3), 354–364 y DOI verificados. Se normaliza el nombre de V. S. Vibashan según el registro editorial. No se atribuyen resultados a la memoria porque no lo cita.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "e65a6cfbc27417250761e458b8a23b9337fe2f7d4768b35976ca3d732421376a"
+    },
+    {
+      "key": "Shahreza_2026_ICASSP",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 84,
+          "text": "Shahreza y Marcel~\\cite{Shahreza_2026_ICASSP} muestran que, pese a capturar información semántica relevante, los MLLMs evaluados en \\textit{zero-shot} siguen ofreciendo un rendimiento de reconocimiento inferior al de modelos especializados en los escenarios de alta precisión estudiados. Este resultado se refiere a reconocimiento facial y no demuestra, por sí mismo, una menor capacidad semántica general ni evalúa directamente FIQA. A partir de esta limitación, consideramos de interés estudiar sistemas híbridos que combinen la capacidad de generar explicaciones de los modelos multimodales con las medidas obtenidas por métodos especializados; se trata de una perspectiva de este trabajo, no de una superioridad de los sistemas híbridos demostrada por ese estudio."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/2510.14866",
+      "consulted_version": "Preprint completo arXiv:2510.14866v1; participación en ICASSP 2026 confirmada por el programa oficial.",
+      "manually_checked_passages": "Resumen, protocolo y tablas 1–2; conclusión; pp. 1–4.",
+      "assessment": "Respalda la inferior precisión de los MLLMs frente a IResNet-50 en los benchmarks estudiados. No demuestra inferioridad semántica general ni superioridad experimental de sistemas híbridos; la memoria distingue ambas cosas. Se conserva URL arXiv y no se inventan DOI ni páginas de actas no comprobados.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "1accf0a77fdfa928d66d5af7abde4e4dfdf536684655a826c8920b1682cbbe0d"
+    },
+    {
+      "key": "Sony_2026_IWBF",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 81,
+          "text": "Sony et al.~\\cite{Sony_2026_IWBF} muestran que los MLLMs pueden generar explicaciones en lenguaje natural basadas en atributos no verificables o alucinados, incluso cuando la decisión de verificación es correcta. Por ello, conviene distinguir entre su capacidad predictiva y su capacidad explicativa. Aunque el estudio analiza comparación facial y no FIQA directamente, sus resultados motivan comprobar, en evaluación de calidad, tanto la alineación de la puntuación con la utilidad biométrica como la correspondencia de los factores descritos con la evidencia visual. La coherencia entre una puntuación y su explicación no garantiza que ambas sean correctas."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.16629",
+      "consulted_version": "Preprint completo arXiv:2603.16629v3; metadatos IEEE.",
+      "manually_checked_passages": "Resumen, planteamiento y análisis de explicaciones; pp. 1–4.",
+      "assessment": "Confirma que decisiones de verificación correctas pueden acompañarse de atributos no verificables o alucinados, y que aportar información de FR no garantiza explicaciones fieles. La memoria delimita correctamente que se estudia comparación facial, no FIQA directamente.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "dec08142967e11bb9b0dd68f61b3e27f92799c99c90d926fc1cc6da34bf849c8"
+    },
+    {
+      "key": "Ma_2025_ICCVW",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 38,
+          "text": "Hay trabajos que también se presentan como FIQA pero que miden calidad perceptual. Es el caso de DSL-FIQA~\\cite{Chen_2024_CVPR}, un modelo basado en transformers que predice el MOS de retratos y que se fija especialmente en zonas de la cara como los ojos y la boca. Está pensado para tareas como la restauración de imágenes, y sus propios autores separan esta evaluación de la reconocibilidad de la cara. El VQualA 2025 FIQA Challenge~\\cite{Ma_2025_ICCVW} sigue la misma línea perceptual."
+        }
+      ],
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025W/VQualA/papers/Ma_VQualA_2025_Challenge_on_Face_Image_Quality_Assessment_Methods_and_ICCVW_2025_paper.pdf",
+      "consulted_version": "Artículo completo CVF.",
+      "manually_checked_passages": "Resumen, introducción y definición del reto/datos, pp. 3448–3450.",
+      "assessment": "Confirma el objetivo perceptual y la comparación con puntuaciones subjetivas del reto. Respalda el uso como ejemplo perceptual; no es prueba de utilidad biométrica. Se conserva la URL CVF sin adjudicar un DOI no verificado.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "8828f7a9317981aa88a8b278e2538a87a5b09d3c064a9a58c38cf0bdc49323a0"
+    },
+    {
+      "key": "Wang_2004_TIP",
+      "cited": false,
+      "contexts": [],
+      "source_url": "https://ece.uwaterloo.ca/~z70wang/publications/ssim.pdf",
+      "consulted_version": "Manuscrito completo de los autores; metadatos de TIP. Entrada no citada.",
+      "manually_checked_passages": "Introducción, primera página.",
+      "assessment": "Define directamente FR, NR y RR según la información de referencia. Es una fuente más precisa para la clasificación de 2.1.2 que el pasaje actualmente citado de Zhang. Se propone añadir esa cita en R03, pendiente de decisión; todavía no está citada en la memoria.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "c83f6f0f5357eb2714ce084d97bef4006358574d06ba546210e505149438b489"
+    },
+    {
+      "key": "Mittal_2012_TIP",
+      "cited": false,
+      "contexts": [],
+      "source_url": "https://live.ece.utexas.edu/publications/2012/TIP%20BRISQUE.pdf",
+      "consulted_version": "Artículo completo, copia de los autores con maquetación IEEE. Entrada no citada.",
+      "manually_checked_passages": "Primera página y resumen.",
+      "assessment": "Confirmados título, autores y datos de publicación de BRISQUE; el objetivo es calidad perceptual sin referencia. No se usa actualmente para fundamentar ninguna afirmación del manuscrito.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "95c0965b456ace5cfa3eef5a92dd961e4bcad0dbb9c13a4ff334709aa3e1a52a"
+    },
+    {
+      "key": "ISO_29794_5",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\01-introduccion.tex",
+          "line": 4,
+          "text": "En un sistema de reconocimiento facial, no todas las imágenes son igual de útiles. Las fotos de baja calidad, ya sea por desenfoque, mala iluminación u otros factores, pueden aumentar de forma notable la tasa de falso rechazo, es decir, que el sistema no reconozca a una persona que sí es quien dice ser~\\cite{Saritas_2026_FG}. Por eso la evaluación de calidad facial se ha convertido en un paso previo habitual en estos sistemas~\\cite{Schlett_2022_CSUR}. En el caso de los documentos de identidad, conviene distinguir los requisitos de captura y presentación establecidos por la autoridad emisora, apoyados en especificaciones como las de la Organización de Aviación Civil Internacional (ICAO), de las medidas de calidad definidas en normas como ISO/IEC 29794-5~\\cite{Kabbani_2024_ECCVW,ISO_29794_5}. Estas medidas aportan información sobre la imagen, pero su utilidad biométrica debe evaluarse mediante el rendimiento del sistema de reconocimiento considerado~\\cite{Schlett_2022_CSUR}."
+        },
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 13,
+          "text": "\\paragraph{Sistemas híbridos.} FaceOracle~\\cite{Kabbani_2024_ECCVW} sigue el camino contrario. Es un asistente conversacional para revisar fotos de documentos de identidad en el que el modelo de lenguaje no estima la calidad. Cuando el usuario pregunta, el asistente llama a los algoritmos de OFIQ, la implementación de referencia de la norma ISO/IEC 29794-5~\\cite{ISO_29794_5}, y redacta la respuesta a partir de lo que devuelven. Para justificar lo que dice, consulta una base documental con los estándares de la ICAO y de ISO, artículos científicos y normativa interna, una técnica conocida como generación aumentada por recuperación (\\textit{Retrieval-Augmented Generation}, RAG). Así puede citar el documento, la página y el párrafo en que se apoya. La prueba de concepto usa gpt-3.5-turbo, aunque los autores recomiendan un modelo privado o abierto para no enviar caras a servicios externos."
+        }
+      ],
+      "source_url": "https://www.iso.org/standard/81005.html",
+      "consulted_version": "Ficha y alcance oficial públicos de ISO. No se ha leído la norma completa de pago.",
+      "manually_checked_passages": "Abstract/scope público, edición 1, fecha 2025-04.",
+      "assessment": "La fuente confirma medidas de propiedades de imágenes faciales y sus casos de uso. Su alcance excluye evaluar rendimiento de algoritmos FIQA y comparar pares de imágenes. Respalda la distinción de A05, pero no autoriza certificar conformidad con cláusulas no consultadas.",
+      "access": "parcial",
+      "pdf_sha256": null
+    },
+    {
+      "key": "Huang_2008_ECCVW",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 11,
+          "text": "La evaluación usa cuatro conjuntos de datos con papeles distintos: LFW~\\cite{Huang_2008_ECCVW} e IJB-B~\\cite{Whitelam_2017_CVPRW}, con fotos reales tomadas sin control; SCFace~\\cite{Grgic_2011_MTAP}, con imágenes de cámaras de vigilancia a tres distancias; y CelebA-HQ~\\cite{Karras_2018_ICLR}, con caras de alta calidad sobre las que se añaden degradaciones artificiales para saber exactamente qué tiene cada imagen."
+        }
+      ],
+      "source_url": "https://cics.umass.edu/~elm/papers/Huang_eccv2008-lfw.pdf",
+      "consulted_version": "Artículo completo del sitio del autor.",
+      "manually_checked_passages": "Resumen e introducción, p. 1.",
+      "assessment": "Confirma imágenes reales con variaciones naturales de pose, iluminación, accesorios y oclusión. La autoría de la versión de workshop 2008 es Huang, Mattar, Berg y Learned-Miller; no debe confundirse con la del informe técnico de 2007.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "004a66b3930dc6aa15d54bafbc7b734b1333669a8bcc08ea5ac93d89c251ae86"
+    },
+    {
+      "key": "Whitelam_2017_CVPRW",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 11,
+          "text": "La evaluación usa cuatro conjuntos de datos con papeles distintos: LFW~\\cite{Huang_2008_ECCVW} e IJB-B~\\cite{Whitelam_2017_CVPRW}, con fotos reales tomadas sin control; SCFace~\\cite{Grgic_2011_MTAP}, con imágenes de cámaras de vigilancia a tres distancias; y CelebA-HQ~\\cite{Karras_2018_ICLR}, con caras de alta calidad sobre las que se añaden degradaciones artificiales para saber exactamente qué tiene cada imagen."
+        }
+      ],
+      "source_url": "https://openaccess.thecvf.com/content_cvpr_2017_workshops/w6/papers/Whitelam_IARPA_Janus_Benchmark-B_CVPR_2017_paper.pdf",
+      "consulted_version": "Artículo completo CVF y metadatos IEEE.",
+      "manually_checked_passages": "Resumen e introducción, p. 1.",
+      "assessment": "Respalda IJB-B como benchmark de reconocimiento no restringido. Se completa la autoría de 12 personas y se usa paginación IEEE 592–600 con su DOI; la versión CVF muestra 90–98.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "a2d7dc9cd96a892fd5ce0f199cd5adcc5d2ad2289af0ac9dad392855fc5e4a14"
+    },
+    {
+      "key": "Grgic_2011_MTAP",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 11,
+          "text": "La evaluación usa cuatro conjuntos de datos con papeles distintos: LFW~\\cite{Huang_2008_ECCVW} e IJB-B~\\cite{Whitelam_2017_CVPRW}, con fotos reales tomadas sin control; SCFace~\\cite{Grgic_2011_MTAP}, con imágenes de cámaras de vigilancia a tres distancias; y CelebA-HQ~\\cite{Karras_2018_ICLR}, con caras de alta calidad sobre las que se añaden degradaciones artificiales para saber exactamente qué tiene cada imagen."
+        }
+      ],
+      "source_url": "https://scface.org/SCface%20-%20Surveillance%20Cameras%20Face%20Database.pdf",
+      "consulted_version": "Artículo completo enlazado desde la web oficial de SCface.",
+      "manually_checked_passages": "Resumen y sección 2.1; pp. 863–867.",
+      "assessment": "Confirma cámaras de vigilancia de distinta calidad y tres distancias: 4,20, 2,60 y 1,00 m. El volumen de revista es de 2011 aunque la publicación online fue en 2009; se conserva 2011.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "ac28dfc5e9d41871dcb6ea5d512df1504b1d70a0012a783422e54e92b84281fe"
+    },
+    {
+      "key": "Karras_2018_ICLR",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\03-analisis-vlms.tex",
+          "line": 11,
+          "text": "La evaluación usa cuatro conjuntos de datos con papeles distintos: LFW~\\cite{Huang_2008_ECCVW} e IJB-B~\\cite{Whitelam_2017_CVPRW}, con fotos reales tomadas sin control; SCFace~\\cite{Grgic_2011_MTAP}, con imágenes de cámaras de vigilancia a tres distancias; y CelebA-HQ~\\cite{Karras_2018_ICLR}, con caras de alta calidad sobre las que se añaden degradaciones artificiales para saber exactamente qué tiene cada imagen."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/1710.10196",
+      "consulted_version": "Artículo completo arXiv:1710.10196v3, versión ICLR 2018.",
+      "manually_checked_passages": "Sección 6.3, p. 7; apéndice C.",
+      "assessment": "Confirma CelebA-HQ como versión de alta calidad de 30000 imágenes a 1024×1024. Las degradaciones experimentales descritas en la memoria proceden de Sarıtaş, no de Karras. La cita identifica el dataset correctamente.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "9157cece1194463b805a2e89ebf512dae996036cd9358bfaccba8eb31c3a6231"
+    },
+    {
+      "key": "Ou_2021_CVPR",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 43,
+          "text": "SDD-FIQA (Ou et al., 2021)~\\cite{Ou_2021_CVPR} lleva un paso más allá el uso de \\textit{embeddings} y el enfoque de evaluación de calidad no supervisada, incorporando tanto la similitud entre imágenes de una misma identidad (intraclase) como la similitud entre imágenes de identidades diferentes (interclase). Para ello, propone medir la separación entre ambas distribuciones mediante la distancia de Wasserstein, considerando que cuanto mayor sea esta separación, mayor será la calidad biométrica de la imagen. A partir de estas distancias, genera pseudoetiquetas de calidad que permiten entrenar una red de regresión encargada de predecir la calidad de nuevas imágenes faciales."
+        },
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 45,
+          "text": "En este contexto, el carácter no supervisado de SDD-FIQA se refiere a que no requiere etiquetas manuales de calidad. La construcción de las distribuciones intraclase e interclase sí utiliza información de identidad, y las pseudoetiquetas resultantes supervisan el entrenamiento de la red de regresión~\\cite{Ou_2021_CVPR}."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/2103.05977",
+      "consulted_version": "Preprint completo arXiv:2103.05977v1 y metadatos IEEE.",
+      "manually_checked_passages": "Figura 2, secciones 3.1–3.3, pp. 2–5.",
+      "assessment": "Confirma distribuciones intra/interclase, distancia de Wasserstein, pseudoetiquetas y regresor con pérdida Huber. El carácter no supervisado se refiere a etiquetas de calidad; la identidad se utiliza para construir las distribuciones, tal como ya precisa A06.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "523be6e6ea16dd89009093cc05cc56dbe03211053fe3a5f78bc7aacfd8c2954f"
+    },
+    {
+      "key": "Terhorst_2020_CVPR",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 41,
+          "text": "Las representaciones mediante \\textit{embeddings} permiten estudiar la calidad de las imágenes faciales en relación con su utilidad para el reconocimiento biométrico. Un ejemplo es SER-FIQ (Terh{\\\"o}rst et al., 2020)~\\cite{Terhorst_2020_CVPR}, que propone una estimación de calidad sin etiquetas de calidad, basada en la robustez de las representaciones faciales. Para ello, cuantifica la dispersión de múltiples \\textit{embeddings} obtenidos de una misma imagen mediante Monte Carlo Dropout. En su evaluación experimental, realizada con los modelos de reconocimiento facial FaceNet y ArcFace sobre los conjuntos de datos Adience y LFW, el método supera a distintas aproximaciones académicas y comerciales en la mayoría de los escenarios analizados. En particular, muestra una mayor capacidad para identificar y descartar imágenes de baja calidad, reduciendo los errores de verificación facial conforme aumenta la proporción de imágenes rechazadas. Estos resultados sugieren que la estabilidad de los \\textit{embeddings} aporta información relevante para estimar la utilidad biométrica de una imagen y constituye una base para explorar otros métodos de evaluación de calidad basados en representaciones profundas."
+        }
+      ],
+      "source_url": "https://conferences.computer.org/cvpr/pdfs/CVPR2020-1XMljIyuXWg2zC9bnL19Tw/716800f650/716800f650.pdf",
+      "consulted_version": "Artículo completo de la edición IEEE.",
+      "manually_checked_passages": "Secciones 3–5; pp. 5652–5658.",
+      "assessment": "Confirma Monte Carlo Dropout, dispersión de embeddings, FaceNet/ArcFace, Adience/LFW y mejora mayoritaria en rechazo de baja calidad. Se mantienen apellido Terhörst y paginación 5650–5659 aprobados en A15.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "29d9e6243b85fd61b66259c9f163d4869e5af068e7ce0b900a5e0e39022d685e"
+    },
+    {
+      "key": "Bai_2023_arXiv",
+      "cited": true,
+      "contexts": [
+        {
+          "file": "Memoria\\secciones\\02-fundamentos.tex",
+          "line": 62,
+          "text": "\\item \\textbf{Arquitecturas multimodales generativas:} incorporan información visual a modelos de lenguaje capaces de generar respuestas en lenguaje natural. Para ello, emplean codificadores visuales que extraen las características de la imagen, cuyas representaciones se adaptan al espacio de entrada del modelo de lenguaje mediante un conector multimodal. Algunos ejemplos representativos son LLaVA~\\cite{Liu_2023_NeurIPS} y Qwen-VL~\\cite{Bai_2023_arXiv}."
+        }
+      ],
+      "source_url": "https://arxiv.org/pdf/2308.12966",
+      "consulted_version": "Informe completo arXiv:2308.12966v3.",
+      "manually_checked_passages": "Sección 2, pp. 2–3.",
+      "assessment": "Confirma codificador visual, LLM y adaptador con atención cruzada que comprime características visuales. Respalda la descripción de modelo generativo y también muestra que las tres familias arquitectónicas no son excluyentes.",
+      "access": "texto_completo_disponible_pasajes_revisados",
+      "pdf_sha256": "b4eca60ae9d3c1548242da02ece0e2f35ce23d3a983255830d98212aa92e3167"
+    }
+  ],
+  "issues": [
+    {
+      "id": "R01",
+      "related": "A12",
+      "status": "sin_modificar_cambio_previamente_rechazado",
+      "location": "3.3, FaceOracle",
+      "finding": "El texto atribuye todas las referencias a OFIQ, pero las respuestas conceptuales de tipo 2 tienen referencias formuladas por los autores. TSA y ARD evalúan componentes distintos.",
+      "proposal": "Distinguir selección de herramientas (97 %) y similitud de respuestas conceptuales; acotar la referencia OFIQ a las preguntas sobre imágenes."
+    },
+    {
+      "id": "R02",
+      "related": "A17",
+      "status": "pendiente_aprobacion",
+      "location": "2.3, 3.1 y 3.4",
+      "finding": "Superlativo de exhaustividad y conclusiones universales sin búsqueda sistemática. La superioridad de Qwen72B frente a tres baselines corresponde a cortes concretos; la ausencia de utilidad biométrica se comprobó en el preprint del survey, no en la edición final.",
+      "proposal": "Referirse al estudio central y a los modelos/protocolos revisados; identificar la versión del survey y limitar las comparaciones al alcance documentado."
+    },
+    {
+      "id": "R03",
+      "related": "A16_revision_manual",
+      "status": "pendiente_aprobacion",
+      "location": "2.1.2, clasificación FR/RR/NR",
+      "finding": "Zhang menciona métodos con/sin referencia y RR para otros contenidos, pero el preprint no desarrolla la definición triple de imágenes del párrafo citado. Wang 2004 sí lo hace explícitamente en la primera página.",
+      "proposal": "Añadir Wang_2004_TIP como respaldo directo de la clasificación, manteniendo el texto. No se ha añadido todavía."
+    },
+    {
+      "id": "R04",
+      "related": "A11_y_A17",
+      "status": "pendiente_aprobacion",
+      "location": "3.3, alucinaciones",
+      "finding": "El modelo mayor del análisis de consistencia es Qwen2.5-32B frente a 7B, pero el estudio general también evalúa 72B. La expresión «modelo de mayor tamaño analizado» puede confundir ambos subconjuntos.",
+      "proposal": "Precisar «En esta prueba, Qwen2.5-32B muestra una mayor consistencia entre sus puntuaciones y sus etiquetas». No cambia la conclusión aprobada en A11."
+    },
+    {
+      "id": "R05",
+      "related": "A13_y_A14",
+      "status": "sin_modificar_cambios_previamente_rechazados",
+      "location": "3.2–3.3",
+      "finding": "Las cifras son reproducidas correctamente, pero siguen sin añadirse condiciones de latencia ni citas locales a las tablas, de acuerdo con los rechazos A13 y A14.",
+      "proposal": "Se registra la limitación de trazabilidad y no se modifican esos pasajes."
+    },
+    {
+      "id": "R06",
+      "related": "A16_acceso",
+      "status": "limitacion_documentada",
+      "location": "Hsu, Estrada-Real e ISO",
+      "finding": "No se obtuvo texto completo de estas tres fuentes. Se contrastaron, respectivamente, presentación y Schlett; resumen institucional; alcance oficial público.",
+      "proposal": "Mantener la distinción de acceso. Para certificar lectura del original de Hsu, de los experimentos de Estrada-Real o de las cláusulas de ISO se necesita su texto completo."
+    },
+    {
+      "id": "R07",
+      "related": "A10",
+      "status": "observacion_sobre_fuente_no_cambio_de_resultados",
+      "location": "Sarıtaş, sección III y tabla I",
+      "finding": "La ecuación define una pAUC normalizada por el límite de rechazo; las tablas se rotulan como área parcial acumulada y sus valores aumentan con el límite.",
+      "proposal": "Conservar las cifras como valores publicados de tabla I y no presentarlas como FNMR puntual ni derivar de ellas una normalización propia. A10 ya distingue área y error puntual."
+    }
+  ],
+  "bibliographic_changes": [
+    {
+      "key": "Hsu_2006_BCC",
+      "field": "doi",
+      "before": "10.1109/BCC.2006.4341617",
+      "after": "10.1109/bcc.2006.4341617"
+    },
+    {
+      "key": "Hsu_2006_BCC",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/bcc.2006.4341617"
+    },
+    {
+      "key": "Saritas_2026_FG",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/fg67764.2026.11557013"
+    },
+    {
+      "key": "Saritas_2026_FG",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/fg67764.2026.11557013"
+    },
+    {
+      "key": "Saritas_2026_FG",
+      "field": "pages",
+      "before": "1--9",
+      "after": "1--10"
+    },
+    {
+      "key": "EstradaReal_2026_IWBF",
+      "field": "doi",
+      "before": "10.1109/IWBF68042.2026.11558180",
+      "after": "10.1109/iwbf68042.2026.11558180"
+    },
+    {
+      "key": "EstradaReal_2026_IWBF",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/iwbf68042.2026.11558180"
+    },
+    {
+      "key": "EstradaReal_2026_IWBF",
+      "field": "pages",
+      "before": null,
+      "after": "1--6"
+    },
+    {
+      "key": "Kabbani_2024_ECCVW",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1007/978-3-031-92089-9_14"
+    },
+    {
+      "key": "Kabbani_2024_ECCVW",
+      "field": "year",
+      "before": "2024",
+      "after": "2025"
+    },
+    {
+      "key": "Kabbani_2024_ECCVW",
+      "field": "booktitle",
+      "before": "European Conference on Computer Vision Workshops (ECCVW)",
+      "after": "Computer Vision -- ECCV 2024 Workshops"
+    },
+    {
+      "key": "Kabbani_2024_ECCVW",
+      "field": "series",
+      "before": null,
+      "after": "Lecture Notes in Computer Science"
+    },
+    {
+      "key": "Kabbani_2024_ECCVW",
+      "field": "volume",
+      "before": null,
+      "after": "15644"
+    },
+    {
+      "key": "Kabbani_2024_ECCVW",
+      "field": "publisher",
+      "before": null,
+      "after": "Springer"
+    },
+    {
+      "key": "Chen_2024_CVPR",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/cvpr52733.2024.00283"
+    },
+    {
+      "key": "Chen_2024_CVPR",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/cvpr52733.2024.00283"
+    },
+    {
+      "key": "Zhang_2025_TOMM",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1145/3722559"
+    },
+    {
+      "key": "Schlett_2022_CSUR",
+      "field": "doi",
+      "before": null,
+      "after": "10.1145/3507901"
+    },
+    {
+      "key": "Schlett_2022_CSUR",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1145/3507901"
+    },
+    {
+      "key": "Schlett_2022_CSUR",
+      "field": "articleno",
+      "before": null,
+      "after": "210"
+    },
+    {
+      "key": "Ou_2024_CVPR",
+      "field": "doi",
+      "before": "10.1109/CVPR52733.2024.00167",
+      "after": "10.1109/cvpr52733.2024.00167"
+    },
+    {
+      "key": "Ou_2024_CVPR",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/cvpr52733.2024.00167"
+    },
+    {
+      "key": "Babnik_2022_ICPR",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/icpr56361.2022.9956444"
+    },
+    {
+      "key": "Babnik_2022_ICPR",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/icpr56361.2022.9956444"
+    },
+    {
+      "key": "Babnik_2024_TBIOM",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/tbiom.2024.3376236"
+    },
+    {
+      "key": "Babnik_2024_TBIOM",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/tbiom.2024.3376236"
+    },
+    {
+      "key": "Atzori_2025_ICCVW",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/iccvw69036.2025.00624"
+    },
+    {
+      "key": "Atzori_2025_ICCVW",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/iccvw69036.2025.00624"
+    },
+    {
+      "key": "Atzori_2025_ICCVW",
+      "field": "pages",
+      "before": null,
+      "after": "5994--6004"
+    },
+    {
+      "key": "Wu_2024_ICML",
+      "field": "series",
+      "before": "PMLR",
+      "after": "Proceedings of Machine Learning Research"
+    },
+    {
+      "key": "Wu_2024_ICML",
+      "field": "publisher",
+      "before": null,
+      "after": "PMLR"
+    },
+    {
+      "key": "Wu_2024_ICML",
+      "field": "url",
+      "before": null,
+      "after": "https://proceedings.mlr.press/v235/wu24ah.html"
+    },
+    {
+      "key": "You_2024_ECCV",
+      "field": "doi",
+      "before": null,
+      "after": "10.1007/978-3-031-72970-6_15"
+    },
+    {
+      "key": "You_2024_ECCV",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1007/978-3-031-72970-6_15"
+    },
+    {
+      "key": "You_2024_ECCV",
+      "field": "pages",
+      "before": null,
+      "after": "259--276"
+    },
+    {
+      "key": "Radford_2021_ICML",
+      "field": "series",
+      "before": null,
+      "after": "Proceedings of Machine Learning Research"
+    },
+    {
+      "key": "Radford_2021_ICML",
+      "field": "volume",
+      "before": null,
+      "after": "139"
+    },
+    {
+      "key": "Radford_2021_ICML",
+      "field": "publisher",
+      "before": null,
+      "after": "PMLR"
+    },
+    {
+      "key": "Radford_2021_ICML",
+      "field": "url",
+      "before": null,
+      "after": "https://proceedings.mlr.press/v139/radford21a.html"
+    },
+    {
+      "key": "Radford_2021_ICML",
+      "field": "author",
+      "before": "Radford, Alec and Kim, Jong Wook and Hallacy, Chris and Ramesh, Aditya and Goh, Gabriel and Agarwal, Sandhini and Sastry, Girish and Askell, Amanda and Mishkin, Pamela and Clark, Jack and others",
+      "after": "Radford, Alec and Kim, Jong Wook and Hallacy, Chris and Ramesh, Aditya and Goh, Gabriel and Agarwal, Sandhini and Sastry, Girish and Askell, Amanda and Mishkin, Pamela and Clark, Jack and Krueger, Gretchen and Sutskever, Ilya"
+    },
+    {
+      "key": "Liu_2023_NeurIPS",
+      "field": "pages",
+      "before": null,
+      "after": "34892--34916"
+    },
+    {
+      "key": "Liu_2023_NeurIPS",
+      "field": "doi",
+      "before": null,
+      "after": "10.52202/075280-1516"
+    },
+    {
+      "key": "Liu_2023_NeurIPS",
+      "field": "url",
+      "before": null,
+      "after": "https://papers.neurips.cc/paper_files/paper/2023/hash/6dcf277ea32ce3288914faf369fe6de0-Abstract-Conference.html"
+    },
+    {
+      "key": "Bai_2025_arXiv",
+      "field": "url",
+      "before": null,
+      "after": "https://arxiv.org/abs/2502.13923"
+    },
+    {
+      "key": "Chaubey_2026_WACV",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/wacv61042.2026.00260"
+    },
+    {
+      "key": "Chaubey_2026_WACV",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/wacv61042.2026.00260"
+    },
+    {
+      "key": "Shahreza_2025_ICCVW",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/iccvw69036.2025.00390"
+    },
+    {
+      "key": "Shahreza_2025_ICCVW",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/iccvw69036.2025.00390"
+    },
+    {
+      "key": "Shahreza_2025_ICCVW",
+      "field": "pages",
+      "before": "3677--3687",
+      "after": "3736--3746"
+    },
+    {
+      "key": "Narayan_2026_TBIOM",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/tbiom.2026.3655668"
+    },
+    {
+      "key": "Narayan_2026_TBIOM",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/tbiom.2026.3655668"
+    },
+    {
+      "key": "Narayan_2026_TBIOM",
+      "field": "author",
+      "before": "Narayan, Kartik and VS, Vibashan and Patel, Vishal M.",
+      "after": "Narayan, Kartik and Vibashan, V. S. and Patel, Vishal M."
+    },
+    {
+      "key": "Shahreza_2026_ICASSP",
+      "field": "url",
+      "before": null,
+      "after": "https://arxiv.org/abs/2510.14866"
+    },
+    {
+      "key": "Sony_2026_IWBF",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/iwbf68042.2026.11558159"
+    },
+    {
+      "key": "Sony_2026_IWBF",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/iwbf68042.2026.11558159"
+    },
+    {
+      "key": "Ma_2025_ICCVW",
+      "field": "url",
+      "before": null,
+      "after": "https://openaccess.thecvf.com/content/ICCV2025W/VQualA/papers/Ma_VQualA_2025_Challenge_on_Face_Image_Quality_Assessment_Methods_and_ICCVW_2025_paper.pdf"
+    },
+    {
+      "key": "Wang_2004_TIP",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/tip.2003.819861"
+    },
+    {
+      "key": "Wang_2004_TIP",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/tip.2003.819861"
+    },
+    {
+      "key": "Mittal_2012_TIP",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/tip.2012.2214050"
+    },
+    {
+      "key": "Mittal_2012_TIP",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/tip.2012.2214050"
+    },
+    {
+      "key": "ISO_29794_5",
+      "field": "url",
+      "before": null,
+      "after": "https://www.iso.org/standard/81005.html"
+    },
+    {
+      "key": "ISO_29794_5",
+      "field": "title",
+      "before": "{ISO/IEC} 29794-5: Information technology -- Biometric sample quality -- Part 5: Face image data",
+      "after": "{ISO/IEC} 29794-5:2025: Information technology -- Biometric sample quality -- Part 5: Face image data"
+    },
+    {
+      "key": "Huang_2008_ECCVW",
+      "field": "url",
+      "before": null,
+      "after": "https://cics.umass.edu/~elm/papers/Huang_eccv2008-lfw.pdf"
+    },
+    {
+      "key": "Whitelam_2017_CVPRW",
+      "field": "doi",
+      "before": null,
+      "after": "10.1109/cvprw.2017.87"
+    },
+    {
+      "key": "Whitelam_2017_CVPRW",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1109/cvprw.2017.87"
+    },
+    {
+      "key": "Whitelam_2017_CVPRW",
+      "field": "pages",
+      "before": "90--98",
+      "after": "592--600"
+    },
+    {
+      "key": "Whitelam_2017_CVPRW",
+      "field": "author",
+      "before": "Whitelam, Cameron and Taborsky, Emma and Blanton, Austin and Maze, Brianna and Adams, Jocelyn and Miller, Tim and Kalka, Nathan and Jain, Anil K. and Duncan, James A. and Allen, Kristen and others",
+      "after": "Whitelam, Cameron and Taborsky, Emma and Blanton, Austin and Maze, Brianna and Adams, Jocelyn and Miller, Tim and Kalka, Nathan and Jain, Anil K. and Duncan, James A. and Allen, Kristen and Cheney, Jordan and Grother, Patrick"
+    },
+    {
+      "key": "Grgic_2011_MTAP",
+      "field": "doi",
+      "before": null,
+      "after": "10.1007/s11042-009-0417-2"
+    },
+    {
+      "key": "Grgic_2011_MTAP",
+      "field": "url",
+      "before": null,
+      "after": "https://doi.org/10.1007/s11042-009-0417-2"
+    },
+    {
+      "key": "Karras_2018_ICLR",
+      "field": "url",
+      "before": null,
+      "after": "https://openreview.net/forum?id=Hk99zCeAb"
+    },
+    {
+      "key": "Ou_2021_CVPR",
+      "field": "doi",
+      "before": "10.1109/CVPR46437.2021.00758",
+      "after": "10.1109/cvpr46437.2021.00758"
+    },
+    {
+      "key": "Ou_2021_CVPR",
+      "field": "url",
+      "before": "https://arxiv.org/abs/2103.05977",
+      "after": "https://doi.org/10.1109/cvpr46437.2021.00758"
+    },
+    {
+      "key": "Ou_2021_CVPR",
+      "field": "pages",
+      "before": null,
+      "after": "7666--7675"
+    },
+    {
+      "key": "Kabbani_2024_ECCVW",
+      "field": "author",
+      "before": "Kabbani, Wassim and Raja, Kiran B. and Ramachandra, Raghavendra and Busch, Christoph",
+      "after": "Kabbani, Wassim and Raja, Kiran and Ramachandra, Raghavendra and Busch, Christoph"
+    },
+    {
+      "key": "Chen_2024_CVPR",
+      "field": "booktitle",
+      "before": "Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR)",
+      "after": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "Ou_2024_CVPR",
+      "field": "booktitle",
+      "before": "Proc. IEEE/CVF Conf. Computer Vision and Pattern Recognition (CVPR)",
+      "after": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "key": "Atzori_2025_ICCVW",
+      "field": "booktitle",
+      "before": "Proc. IEEE/CVF Int. Conf. Computer Vision Workshops (ICCVW)",
+      "after": "Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)"
+    },
+    {
+      "key": "Shahreza_2025_ICCVW",
+      "field": "booktitle",
+      "before": "Proc. IEEE/CVF Int. Conf. Computer Vision Workshops (ICCVW)",
+      "after": "Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)"
+    },
+    {
+      "key": "Ma_2025_ICCVW",
+      "field": "booktitle",
+      "before": "Proc. IEEE/CVF Int. Conf. Computer Vision Workshops (ICCVW)",
+      "after": "Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)"
+    }
+  ],
+  "validation": {
+    "bibtex_entries": 32,
+    "bibtex_warnings": 0,
+    "missing_citation_keys": [],
+    "duplicate_keys": [],
+    "auxiliary_pdf_pages": 3,
+    "auxiliary_pdf_visually_checked": true,
+    "main_pdf_recompiled": false
+  },
+  "snapshot_note": "Las ubicaciones y textos de los contextos corresponden al estado revisado en A16, anterior al bloque de cambios A18/A21/A23/A24. Véase decisiones-auditoria.json para el estado de edición y compilación actual."
+}

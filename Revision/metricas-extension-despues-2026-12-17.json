@@ -1,0 +1,136 @@
+{
+  "physical_pdf_pages": 17,
+  "body_1_to_3_approx_page_equivalents": 11.42,
+  "chapters": [
+    {
+      "title": "Introducción",
+      "approx_page_equivalents": 1.27
+    },
+    {
+      "title": "Fundamentos y estado del arte",
+      "approx_page_equivalents": 4.49
+    },
+    {
+      "title": "Análisis de los VLM para la evaluación de calidad biométrica facial",
+      "approx_page_equivalents": 5.66
+    }
+  ],
+  "subsections": [
+    {
+      "section": "1.0",
+      "title": "Texto de apertura de sección",
+      "words": 0
+    },
+    {
+      "section": "1.1",
+      "title": "Contexto y motivación",
+      "words": 336,
+      "figure_environments": 0,
+      "table_environments": 0,
+      "caption_words": 0,
+      "table_and_caption_words": 0,
+      "pdf_physical_start": 3,
+      "approx_page_equivalents": 0.67
+    },
+    {
+      "section": "1.2",
+      "title": "Objetivos y alcance del trabajo",
+      "words": 196,
+      "figure_environments": 0,
+      "table_environments": 0,
+      "caption_words": 0,
+      "table_and_caption_words": 0,
+      "pdf_physical_start": 3,
+      "approx_page_equivalents": 0.56
+    },
+    {
+      "section": "2.0",
+      "title": "Texto de apertura de sección",
+      "words": 42
+    },
+    {
+      "section": "2.1",
+      "title": "Evaluación de calidad de imagen y calidad biométrica facial",
+      "words": 850,
+      "figure_environments": 1,
+      "table_environments": 0,
+      "caption_words": 30,
+      "table_and_caption_words": 0,
+      "pdf_physical_start": 4,
+      "approx_page_equivalents": 2.5
+    },
+    {
+      "section": "2.2",
+      "title": "Modelos de visión-lenguaje: fundamentos y arquitecturas",
+      "words": 437,
+      "figure_environments": 0,
+      "table_environments": 0,
+      "caption_words": 0,
+      "table_and_caption_words": 0,
+      "pdf_physical_start": 6,
+      "approx_page_equivalents": 1.09
+    },
+    {
+      "section": "2.3",
+      "title": "Aplicación de los VLM a la evaluación de calidad de imagen facial",
+      "words": 337,
+      "figure_environments": 0,
+      "table_environments": 0,
+      "caption_words": 0,
+      "table_and_caption_words": 0,
+      "pdf_physical_start": 8,
+      "approx_page_equivalents": 0.75
+    },
+    {
+      "section": "3.0",
+      "title": "Texto de apertura de sección",
+      "words": 20
+    },
+    {
+      "section": "3.1",
+      "title": "Métodos y enfoques representativos",
+      "words": 466,
+      "figure_environments": 2,
+      "table_environments": 1,
+      "caption_words": 55,
+      "table_and_caption_words": 75,
+      "pdf_physical_start": 8,
+      "approx_page_equivalents": 2.38
+    },
+    {
+      "section": "3.2",
+      "title": "Capacidad para identificar degradaciones y estimar la calidad biométrica",
+      "words": 508,
+      "figure_environments": 0,
+      "table_environments": 0,
+      "caption_words": 0,
+      "table_and_caption_words": 0,
+      "pdf_physical_start": 11,
+      "approx_page_equivalents": 1.04
+    },
+    {
+      "section": "3.3",
+      "title": "Explicabilidad, robustez y limitaciones",
+      "words": 572,
+      "figure_environments": 0,
+      "table_environments": 0,
+      "caption_words": 0,
+      "table_and_caption_words": 0,
+      "pdf_physical_start": 12,
+      "approx_page_equivalents": 1.3
+    },
+    {
+      "section": "3.4",
+      "title": "Discusión y perspectivas futuras",
+      "words": 374,
+      "figure_environments": 0,
+      "table_environments": 0,
+      "caption_words": 0,
+      "table_and_caption_words": 0,
+      "pdf_physical_start": 13,
+      "approx_page_equivalents": 0.79
+    }
+  ],
+  "prose_total_words": 4138,
+  "method": "Recuento aproximado de palabras desde LaTeX sin títulos, etiquetas, citas, figuras ni tablas; se conservan términos ingleses y cifras. Páginas equivalentes estimadas entre destinos de encabezados del PDF, usando la altura útil de página; incluyen ilustraciones y espacio de composición. Se excluye la sección 4."
+}

@@ -1,0 +1,246 @@
+{
+  "total_preguntas": 28,
+  "decisiones": [
+    {
+      "pregunta": 1,
+      "id": "A01",
+      "decision": "aprobada",
+      "alcance": "Eliminar el primer párrafo administrativo de 1.1 y comenzar con el problema de calidad y reconocimiento facial.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 2,
+      "id": "A02",
+      "decision": "aprobada_con_matices",
+      "alcance": "Describir una revisión narrativa que parte de Employing Vision-Language Models for Face Image Quality Assessment y busca trabajos fundamentales en FIQA, VLMs y explicabilidad.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 3,
+      "id": "A03",
+      "decision": "aprobada",
+      "alcance": "Concretar tres objetivos: clasificar enfoques, comparar resultados según protocolos y sintetizar aportaciones y limitaciones en utilidad biométrica, consistencia y fidelidad de las explicaciones.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 4,
+      "id": "A04",
+      "decision": "aprobada",
+      "alcance": "Actualizar el planteamiento al índice reorganizado con el tutor, los tres objetivos y la metodología de revisión narrativa; explicitar que se comparan resultados publicados por otros autores.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 5,
+      "id": "A05",
+      "decision": "aprobada",
+      "alcance": "Distinguir requisitos de captura, medidas de calidad OFIQ y utilidad biométrica en 1.1 y FaceOracle; evitar inferir validez administrativa o rendimiento universal a partir de una puntuación.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 6,
+      "id": "A06",
+      "decision": "aprobada",
+      "alcance": "Precisar que sin referencia no determina el objetivo perceptual o biométrico, y que SDD-FIQA utiliza identidades y pseudoetiquetas aunque no requiera etiquetas manuales de calidad.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 7,
+      "id": "A07",
+      "decision": "aprobada",
+      "alcance": "Sustituir el marcador pendiente de baselines por descripciones breves de FaceQAN, eDifFIQA y ViT-FIQA, explicando cómo estiman calidad y su relación con el reconocedor facial, con sus citas.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 8,
+      "id": "A08",
+      "decision": "aprobada_con_matices",
+      "alcance": "Añadir solo el detalle necesario, brevemente y sin tabla, sobre la cobertura de los factores de calidad y distinguir su uso en entrenamiento, su detección y la fidelidad de sus explicaciones.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 9,
+      "id": "A09",
+      "decision": "rechazada",
+      "alcance": "Dejar la presentación actual de la comparabilidad de resultados sin añadir síntesis de protocolos, ni en tabla ni en texto.",
+      "aplicada_en_fuentes": false
+    },
+    {
+      "pregunta": 10,
+      "id": "A10",
+      "decision": "aprobada_con_matices",
+      "alcance": "Aclarar que la cifra es el área bajo la curva hasta el 10 % de rechazo y sustituir prácticamente empatado por presenta valores próximos, sin añadir en este protocolo a esa expresión.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 11,
+      "id": "A11",
+      "decision": "aprobada",
+      "alcance": "Sustituir la generalización sobre modelos grandes que razonan mejor por la mayor consistencia entre puntuaciones y etiquetas del modelo de mayor tamaño analizado.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 12,
+      "id": "A12",
+      "decision": "rechazada",
+      "alcance": "Mantener la redacción actual de los resultados de FaceOracle, sin aplicar la separación propuesta de selección de herramientas, referencias OFIQ y preguntas conceptuales.",
+      "aplicada_en_fuentes": false
+    },
+    {
+      "pregunta": 13,
+      "id": "A13",
+      "decision": "rechazada",
+      "alcance": "Mantener el párrafo de coste sin añadir las condiciones de hardware, lote y prompt de la comparación de latencia.",
+      "aplicada_en_fuentes": false
+    },
+    {
+      "pregunta": 14,
+      "id": "A14",
+      "decision": "rechazada",
+      "alcance": "Mantener la colocación actual de las citas sin añadir citas locales ni referencias a tablas o secciones junto a las cifras de la sección 3.",
+      "aplicada_en_fuentes": false
+    },
+    {
+      "pregunta": 15,
+      "id": "A15",
+      "decision": "aprobada",
+      "alcance": "Unificar SER-FIQ con la edición IEEE verificada: apellido Terhörst, páginas 5650–5659, DOI 10.1109/CVPR42600.2020.00569 y enlace a esa edición.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 16,
+      "id": "A16",
+      "decision": "aprobada_con_revision_manual",
+      "alcance": "Uniformar la bibliografía y realizar antes una lectura manual de las citas en contexto y de los pasajes pertinentes de sus fuentes. Revisados 32 registros, 28 citados; 25 fuentes citadas contrastadas en textos completos y 3 con acceso parcial documentado. Corregidos metadatos; incidencias de contenido pendientes se registran sin aplicar cambios rechazados.",
+      "aplicada_en_fuentes": true,
+      "informe": "Revision/verificacion-citas-a16.md",
+      "registro": "Revision/verificacion-citas-a16.json",
+      "validacion": "32 entradas procesadas por BibTeX sin advertencias; 28 claves citadas existentes; inspección visual de las tres páginas del PDF auxiliar."
+    },
+    {
+      "pregunta": 17,
+      "id": "A17",
+      "decision": "aprobada_parcial_con_comprobacion_pendiente",
+      "alcance": "Aplicadas las frases aprobadas: El estudio central de esta revisión es el de Sarıtaş et al.; y supera a los otros tres métodos especializados en los cortes del 10 % y 20 % de rechazo. La discusión de 3.4 ya se había acotado con A24. El usuario solicita comprobar la edición publicada de Zhang 2025 antes de decidir sobre la afirmación de ausencia de utilidad biométrica. No se consiguió texto completo de esa edición: ACM devuelve HTTP 403, arXiv solo ofrece v1 de 2024 y el navegador de la sesión no se puede inicializar. Esa frase de 2.3 sigue sin modificarse y pendiente de verificación; no se certifica su validez para 2025.",
+      "aplicada_en_fuentes": true,
+      "fecha": "2026-12-17",
+      "comprobacion": "Revision/comprobacion-survey-publicado-a17.md"
+    },
+    {
+      "pregunta": 18,
+      "id": "A18",
+      "decision": "aprobada",
+      "alcance": "Reducir repeticiones de motivación y definiciones. Se conserva Hsu en 1.1 como antecedente histórico, se reserva el desarrollo de calidad perceptual y utilidad a 2.1 y se mantiene la distinción de propiedades explicativas en 3.3 con una introducción más breve.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 19,
+      "id": "A19",
+      "decision": "aprobada",
+      "alcance": "Concentrar la definición de sistemas híbridos en 2.2, la descripción de FaceOracle en 3.1, la evidencia en 3.3 y las perspectivas en 3.4. Recortadas las reiteraciones de funciones y remitida la interpretación de Shahreza a la discusión. La conversión de niveles textuales se explica en 2.3, distinguiendo los cinco niveles de Q-Align de la variante binaria de Q-Bench.",
+      "aplicada_en_fuentes": true,
+      "fecha": "2026-12-17"
+    },
+    {
+      "pregunta": 20,
+      "id": "A20",
+      "decision": "aprobada_con_matices_parcial",
+      "alcance": "Aplicadas las tres formulaciones elegidas por el usuario: Los autores prueban con distintos prompts, variando su complejidad y contenido; su hermano mayor de 32.000 millones; los modelos alucinan. Posteriormente el usuario aprueba desarrollar VLMs, MLLMs y LMMs en su primera aparición en prosa, excluyendo títulos: VLMs en resumen y 1.1, LMMs al presentar Q-Align en 2.3 y MLLMs al presentar Sony en 3.3. Se mantiene la definición conceptual de VLMs en 2.2 sin repetir la expansión. También aprueba el mismo criterio para FMR y FNMR: se desarrollan en 2.1.2 antes de la primera figura EvR como False Match Rate (tasa de falsas coincidencias) y False Non-Match Rate (tasa de falsas no coincidencias), indicando que el umbral se establece para una FMR determinada. Solo las distinciones restantes entre verificación, identificación y comparación siguen pendientes.",
+      "aplicada_en_fuentes": true,
+      "fecha": "2026-12-17"
+    },
+    {
+      "pregunta": 21,
+      "id": "A21",
+      "decision": "aprobada",
+      "alcance": "Uniformar las menciones de métodos con nombre y cita numérica IEEE, retirando autor-año redundante en SER-FIQ, SDD-FIQA y CLIB-FIQA. Se conserva 2006 en Hsu por su función histórica.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 22,
+      "id": "A22",
+      "decision": "aprobada",
+      "alcance": "La línea de descarte al azar de EvR se rotula como comportamiento esperado. El pie de figura indica FMR fijada y conserva la advertencia de que no son datos reales. El diagrama de enfoques se identifica como esquema simplificado. Recompilación y revisión visual de ambas figuras correctas.",
+      "aplicada_en_fuentes": true,
+      "fecha": "2026-12-17"
+    },
+    {
+      "pregunta": 23,
+      "id": "A23",
+      "decision": "aprobada",
+      "alcance": "Recompilar y revisar la maquetación. Índice en una página compartida con el resumen; esquema redistribuido con las mismas relaciones para aumentar legibilidad; columnas de la tabla y bibliografía alineadas a la izquierda; referencias sin división entre páginas. PDF revisado de 18 páginas físicas, sin advertencias de citas ni desbordamientos o espaciado insuficiente.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 24,
+      "id": "A24",
+      "decision": "aprobada",
+      "alcance": "Redactar el resumen con enfoque, hallazgos y límites; cerrar 3.4 como síntesis de evidencia y perspectivas propias y escribir dos párrafos de conclusiones. No se dan por aprobadas las correcciones restantes de 2.3 y 3.1 incluidas en A17.",
+      "aplicada_en_fuentes": true
+    },
+    {
+      "pregunta": 25,
+      "id": "A25",
+      "decision": "aprobada",
+      "alcance": "Portada completada con Lucas Alvarez Vizner, Alejandro Ramirez Iglesias, profesor David Ortega del Campo y curso 2026/2027 confirmado por el usuario. Se mantiene Borrador en revisión hasta aprobar la versión final; su retirada corresponde al cierre de entrega.",
+      "aplicada_en_fuentes": true,
+      "fecha": "2026-12-17"
+    }
+  ],
+  "siguiente_pregunta": 26,
+  "preguntas_pendientes": [
+    17,
+    20,
+    26,
+    27,
+    28
+  ],
+  "analisis_extension": {
+    "fecha": "2026-12-17",
+    "alcance": "Secciones 1–3, excluidas las conclusiones finales. Contraste con el índice del profesor facilitado por el usuario.",
+    "informe": "Revision/analisis-extension-2026-12-17.md",
+    "metricas": "Revision/metricas-extension-2026-12-17.json",
+    "estado": "propuestas_aprobadas_y_aplicadas",
+    "resumen": "Aplicados recortes, 2.1.3, traslado de resultados de CLIB-FIQA a 3.2, distinción de estabilidad de puntuación y ordenación en 3.3 y concreción futura en 3.4. Índice principal y conclusiones finales conservados. A27 no se considera cerrado ni se aprueba la entrega final por este ajuste.",
+    "autorizacion": "Lucas: realiza esas propuestas",
+    "informe_aplicacion": "Revision/aplicacion-extension-2026-12-17.md",
+    "metricas_despues": "Revision/metricas-extension-despues-2026-12-17.json",
+    "palabras_antes": 4615,
+    "palabras_despues": 4138,
+    "reduccion_palabras": 477,
+    "reduccion_porcentaje": 10.3
+  },
+  "incidencias_adicionales_pendientes": [
+    {
+      "id": "R03",
+      "alcance": "Añadir una cita directa a Wang 2004 para la clasificación FR/RR/NR",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "R04",
+      "alcance": "Precisar que modelo de mayor tamaño en la prueba de consistencia se refiere a Qwen2.5-32B frente a 7B",
+      "estado": "pendiente_aprobacion"
+    }
+  ],
+  "pdf_pendiente_recompilacion": false,
+  "aclaraciones_pendientes": [
+    {
+      "numero_indicado": 29,
+      "motivo": "La lista tiene 28 puntos. Se ha solicitado distinguir entre 19 y 20; no se aplica ninguno por suposición.",
+      "estado": "sustituida_por_revision_secuencial_desde_19",
+      "seguimiento": "El usuario ha retomado la revisión desde A19 y lo ha aprobado expresamente. A20 tiene aprobación parcial de tres expresiones; no se interpreta aprobado por el antiguo número 29."
+    }
+  ],
+  "ultima_validacion": {
+    "pdf": "Memoria/memoria.pdf",
+    "paginas_fisicas": 17,
+    "claves_citadas": 28,
+    "claves_ausentes": [],
+    "advertencias_bibtex": 0,
+    "advertencias_latex": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 0,
+    "fecha": "2026-12-17",
+    "revision_visual": "Revisadas las 17 páginas en hojas de contacto y a tamaño legible las páginas físicas 8, 10–14, con los apartados redistribuidos, figuras, tabla y discusión. Sin solapamientos ni recortes. Sección 4 idéntica por comparación de bytes y SHA-256.",
+    "alcance": "Aplicación de las propuestas editoriales aprobadas para secciones 1–3; decisiones restantes de auditoría pendientes."
+  }
+}

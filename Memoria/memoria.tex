@@ -8,12 +8,15 @@
 \input{portada}
 \hypersetup{pageanchor=true}
 \input{secciones/00-resumen}
-\tableofcontents
+{\small\tableofcontents}
 \newpage
 \input{secciones/01-introduccion}
 \input{secciones/02-fundamentos}
 \input{secciones/03-analisis-vlms}
 \input{secciones/04-conclusiones}
 \bibliographystyle{IEEEtran}
+\begingroup
+\newcommand{\BIBdecl}{\raggedright\interlinepenalty=10000}
 \bibliography{bibliografia}
+\endgroup
 \end{document}

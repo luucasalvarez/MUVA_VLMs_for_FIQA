@@ -1,0 +1,219 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{array,longtable,booktabs,xcolor,hyperref,needspace}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue,pdftitle={Auditoría de la memoria FIQA}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\flushbottom
+\newcommand{\hallazgo}[4]{\Needspace{9\baselineskip}\subsection*{#1. #2}\textbf{Ubicación:} #3.\quad\textbf{Prioridad:} #4.\par}
+\begin{document}
+{\LARGE\bfseries Auditoría de la memoria FIQA\par}
+{\large 16 de diciembre de 2026\par}
+\bigskip
+\textbf{Objeto.} Revisar la memoria después de incorporar las seis aportaciones de Lucas. La auditoría distingue requisitos expresos de la guía, recomendaciones de redacción científica y decisiones editoriales. Todos los cambios A01--A27 son propuestas: no se han aplicado. La sección 3.4 y las conclusiones permanecen pendientes de aprobación.
+
+\textbf{Fuentes de la auditoría.} Guía oficial \texttt{trabajos\_BI\_oct26.pdf}, especialmente su página 1; planteamiento del repositorio; fuentes LaTeX y bibliografía; artículos originales y documentación primaria relacionados al final. No se ha modificado la guía ni se ha supuesto que el planteamiento interno sea una rúbrica oficial.
+
+\textbf{Dictamen.} El documento es una revisión narrativa en desarrollo, con pregunta pertinente, bibliografía y análisis de resultados publicados. Puede satisfacer el trabajo teórico pedido sin proponer un método nuevo ni ejecutar experimentos propios. Antes de entregar, necesita cerrar las partes pendientes, hacer más trazable la selección y comparación de evidencia, acotar algunas afirmaciones y preparar la presentación.
+
+\section{Qué exige realmente la guía}
+La guía describe un trabajo teórico de profundización, no un proyecto experimental obligatorio. Recomienda formato de artículo científico; no impone dos columnas, plantilla IEEE, revisión sistemática, protocolo PRISMA, hipótesis estadística ni resultados originales. Tampoco fija un número mínimo de referencias ni exige DOI para todas ellas. Tales condiciones no deben inventarse durante la auditoría.
+
+\small
+\begin{longtable}{@{}p{0.09\linewidth}p{0.43\linewidth}p{0.42\linewidth}@{}}
+\toprule ID & Condición de la guía & Estado y evidencia \\
+\midrule\endhead
+G01 & Desarrollar un tema avanzado de biometría. & Cumple: tema 4, VLMs para calidad facial. \\
+G02 & Profundizar más allá de las sesiones del curso. & Parcial: hay análisis técnico; no se puede cotejar con las clases porque sus materiales no están en esta revisión. \\
+G03 & Documento resumen de unas 15 páginas. & Aproximado: PDF actual de 16 páginas, incluyendo portada, índice y referencias. La guía no aclara qué elementos cuentan. No es un incumplimiento automático. \\
+G04 & Bibliografía consultada incluida. & Cumple formalmente; queda trabajo de trazabilidad y uniformidad. \\
+G05 & Formato de artículo científico recomendado. & Parcial: clase article, pregunta, estado del arte y discusión; resumen y cierre pendientes, apertura administrativa. Es recomendación, no formato obligatorio. \\
+G06 & Presentación de unas 20 transparencias. & Pendiente: no se encuentra presentación en el repositorio. Podría existir fuera de él. \\
+G07 & Grupo de dos alumnos obligatorio. & No verificable administrativamente: consta Lucas y Alex en el contexto de la conversación, pero la portada conserva un autor genérico y no identifica a ambos. \\
+G08 & Artículo orientativo proporcionado por el profesor. & Hay un artículo central identificado. Su procedencia docente no puede verificarse solo con los archivos. \\
+G09 & Selección de tema diferente por grupo e índice tentativo. & Tema e índice presentes; la exclusividad respecto a otros grupos no es verificable aquí. \\
+G10 & Entrevista con el profesor para consensuar objetivos y estructura. & La historia de Git indica reorganización según el tutor; no consta acta. No debe inferirse que la entrevista no se hizo. \\
+G11 & Tema 4: identificar y explicar iluminación, pose, oclusiones, resolución y condiciones de captura, y relacionarlo con utilidad biométrica. & Parcial: núcleo bien orientado; la evidencia específica sobre pose y oclusión está menos desarrollada que la de otras degradaciones. \\
+G12 & Entrega: 20 de diciembre de 2026. Trabajo: 30\,\% de la nota. & Plazo y peso confirmados en la guía. El profesor asignado a temas 1--7 es David Ortega. Entrega y calificación aún no verificables. \\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\section{Condiciones para una revisión científica rigurosa}
+Estas condiciones son criterios de calidad propuestos para esta auditoría. No sustituyen la guía ni convierten la práctica en una investigación experimental. Una revisión aporta valor mediante selección justificada, organización, contraste y síntesis crítica de evidencia. Un experimento propio requeriría, además, diseño, datos y ejecución verificable, pero no es el alcance actual.
+
+\small
+\begin{longtable}{@{}p{0.08\linewidth}p{0.46\linewidth}p{0.40\linewidth}@{}}
+\toprule ID & Criterio científico & Evaluación \\
+\midrule\endhead
+C01 & Problema delimitado y pregunta respondible. & Cumple: utilidad biométrica y explicaciones diferenciadas de percepción. \\
+C02 & Motivación y vacío sustentados por literatura. & Parcial: hay fuentes; algunas afirmaciones generales necesitan acotación. A01, A17. \\
+C03 & Objetivo y contribución propios de una revisión. & Parcial: objetivos amplios; conviene declarar qué síntesis ofrece. A03. \\
+C04 & Alcance coherente con el título y con la guía. & Parcial: contextualización suficiente, pero vigilar el desplazamiento hacia reconocimiento genérico. A04, A08. \\
+C05 & Método de búsqueda y selección transparente. & Falta: no hay fuentes de búsqueda, fecha de corte ni criterios de selección documentados. A02. \\
+C06 & Fuentes originales y versiones identificables. & Parcial: existen citas adecuadas, con metadatos y accesos mejorables. A14--A16. \\
+C07 & Correspondencia entre afirmación y evidencia. & Parcial: controles numéricos positivos; algunas inferencias exceden lo medido. A10--A13, A17. \\
+C08 & Protocolos y métricas suficientes para interpretar cifras. & Parcial: explicar FMR, FNMR, pAUC, reconocedores y condiciones de coste. A09, A10, A13. \\
+C09 & Separar resultados publicados, interpretación propia y propuestas. & Mejorado con las seis incorporaciones; falta uniformidad en pasajes antiguos. A11, A12, A17. \\
+C10 & Reconocer limitaciones sin generalizar más allá del estudio. & Parcial: 3.4 lo intenta, pero necesita revisión tras completar evidencia. A17, A24. \\
+C11 & Síntesis crítica y comparación entre trabajos. & Presente en la tabla conceptual; falta una síntesis de protocolos/resultados y cobertura de factores. A08, A09. \\
+C12 & Conclusiones que respondan a la pregunta. & Pendiente deliberado. A24. \\
+C13 & Resumen congruente con el contenido real. & No cumple aún: sigue describiendo una propuesta inicial sin resultados. A24. \\
+C14 & Claridad, precisión y ausencia de repeticiones evitables. & Parcial. A18--A21. \\
+C15 & Figuras, citas y referencias internas trazables. & Compila; figuras identificadas, con detalles de interpretación y legibilidad por ajustar. A22, A23. \\
+C16 & Entrega completa y autoría identificada. & Pendiente: portada, presentación y cierre editorial. A25--A27. \\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\section{Qué se ha incorporado y qué se ha matizado}
+\begin{enumerate}
+\item En 1.1, entre los anteriores párrafos segundo y tercero: Hsu et al. (2006), 27 medidas manuales y fusión, incluida red neuronal. Se presenta como antecedente temprano, no como origen absoluto demostrado de FIQA.
+\item Al final de 1.1: aprovechamiento del espacio de características, concretado mediante CLIP y CLIB-FIQA para evitar una promesa genérica de mayor precisión sin condiciones.
+\item Al final de CLIB-FIQA en 2.3: EVRC, ocho datasets, tres reconocedores, resultados y ablación. Se cambia ``supera a todos'' por ``mayoría de escenarios'', porque el propio artículo indica excepciones.
+\item Nuevo párrafo de Q-Align al final de 2.3: entrenamiento con niveles textuales y conversión a puntuación en inferencia. Se distingue calidad perceptual de utilidad biométrica.
+\item En 3.3: Sony et al., decisiones correctas con explicaciones no sustentadas; se explicita que el estudio es de comparación facial, no evaluación directa de FIQA.
+\item En 3.3: Shahreza y Marcel, menor rendimiento de reconocimiento en los escenarios estudiados. La propuesta híbrida se identifica como interpretación de esta memoria, no como resultado experimental de ese artículo.
+\end{enumerate}
+
+\section{Cambios propuestos para aprobación individual}
+\textbf{Alta} indica impacto en la interpretación científica o en un requisito de entrega; \textbf{media}, claridad o trazabilidad mejorables; \textbf{baja}, presentación editorial. Ningún punto de esta lista se ha aplicado automáticamente.
+
+\hallazgo{A01}{Apertura científica de la introducción}{1.1, primer párrafo}{media}
+\textbf{Problema.} Abrir con la asignatura, el máster y la universidad sitúa una actividad docente, pero no plantea el problema científico. No vuelve inválido el trabajo, aunque debilita su aspecto de artículo.
+\textbf{Propuesta.} Retirar ese párrafo del cuerpo o trasladarlo a la portada. Comenzar con el problema de calidad y errores de verificación del párrafo siguiente, revisando su enlace con Hsu. Aprobar solo este traslado no autoriza reescribir todo 1.1.
+
+\hallazgo{A02}{Método de revisión no documentado}{1.2 y proceso de búsqueda}{alta}
+\textbf{Problema.} Se dice que es una revisión, pero no cómo se eligieron los artículos. La selección puede parecer arbitraria y los lectores no pueden reconstruirla.
+\textbf{Propuesta.} Añadir un párrafo de metodología de revisión narrativa: fuentes efectivamente utilizadas, términos, fecha de corte, criterios de inclusión/exclusión y motivo de los estudios centrales. No inventar búsquedas retrospectivas ni llamarla revisión sistemática. La guía no exige PRISMA.
+
+\hallazgo{A03}{Contribución y objetivos verificables}{1.2}{media}
+\textbf{Problema.} ``Ofrecer una visión general'' y ``analizar qué aportan'' son objetivos razonables pero poco verificables.
+\textbf{Propuesta.} Formular tres entregables intelectuales: clasificación de enfoques, comparación condicionada a protocolos y síntesis de utilidad/consistencia/fidelidad. Esta contribución basta para una revisión docente; no requiere afirmar novedad experimental.
+
+\hallazgo{A04}{Guía, planteamiento e índice no están alineados por escrito}{Contexto y estructura de la memoria}{media}
+\textbf{Problema.} El planteamiento aún presenta el índice antiguo con experimentación/evaluación separada; la memoria sigue la reorganización del tutor. Esto puede confundir a quienes colaboran.
+\textbf{Propuesta.} Actualizar el planteamiento para reflejar el índice consensuado y registrar que la comparación usa resultados publicados. Conservar la pregunta central. No restaurar la estructura antigua solo porque figure en Contexto.
+
+\hallazgo{A05}{Cumplimiento de captura y utilidad biométrica}{1.1 y FaceOracle en 3.1/3.3}{alta}
+\textbf{Problema.} La frase sobre fotografías que ``deben cumplir'' ISO/IEC 29794-5 mezcla medición de calidad, requisitos de presentación y obligatoriedad de expedición. Una puntuación OFIQ no demuestra por sí sola el rendimiento de cualquier reconocedor ni una validez administrativa universal.
+\textbf{Propuesta.} Distinguir requisitos de captura/autoridad, medidas de calidad y validación por reconocimiento. Precisar las versiones normativas: FaceOracle usó documentación disponible entonces; ISO/IEC 29794-5:2025 es la edición final citada ahora. Fuente S08.
+
+\hallazgo{A06}{Alcance de ``sin referencia'' y ``no supervisado''}{2.1, NR-IQA y SDD-FIQA}{media}
+\textbf{Problema.} Ausencia de imagen de referencia no convierte automáticamente la utilidad biométrica en calidad perceptual. Tampoco ``sin etiquetas de calidad'' implica ausencia de cualquier anotación: las distribuciones intra/interclase presuponen información de identidad durante la generación de pseudoetiquetas.
+\textbf{Propuesta.} Añadir una precisión breve para distinguir referencia visual, etiquetas de calidad e identidades. Mantener el término empleado por los autores para SDD-FIQA, explicando su alcance.
+
+\hallazgo{A07}{Baselines todavía sin describir}{2.1, marcador FaceQAN/eDifFIQA/ViT-FIQA}{alta}
+\textbf{Problema.} Tres métodos usados para interpretar los resultados siguen como pendiente.
+\textbf{Propuesta.} Añadir una o dos frases por método sobre señal de calidad y dependencia del reconocedor, sin abrir una revisión extensa. Relacionar su descripción con su papel de baseline. Es una necesidad de coherencia del documento, no una lista impuesta literalmente por la guía.
+
+\hallazgo{A08}{Cobertura desigual de factores solicitados}{2.3 y 3.2--3.3}{alta}
+\textbf{Problema.} Se desarrolla más evidencia sobre resolución, desenfoque e iluminación que sobre explicaciones de pose y oclusión. Que CLIB-FIQA use atributos de entrenamiento no demuestra que sus explicaciones sean fieles, ni que todas las degradaciones se evalúen igual.
+\textbf{Propuesta.} Incluir una matriz pequeña: factor, estudio, tipo de evaluación y evidencia/limitación. Donde no exista evidencia directa en los artículos leídos, declararlo. No requiere realizar experimentos nuevos.
+
+\hallazgo{A09}{Falta una síntesis de protocolos y resultados}{tabla conceptual de 3.1 y análisis de 3.2}{alta}
+\textbf{Problema.} La tabla existente compara conceptos; no permite revisar juntos dataset, reconocedor, métrica y alcance de cada cifra. También puede dejar en segundo plano CLIB-FIQA, aunque ahora se desarrolla en 2.3.
+\textbf{Propuesta.} Añadir una tabla breve de evidencia, sin ranking global: estudio, tarea, datos, protocolo, métrica y hallazgo. Incluir CLIB-FIQA y distinguir Q-Align como contexto perceptual. La precisión numérica no debe aparentar compatibilidad de protocolos.
+
+\hallazgo{A10}{Interpretación de pAUC y del supuesto empate}{2.1 y 3.2, utilidad biométrica}{alta}
+\textbf{Problema.} El límite de rechazo del 10\,\% se expresa como ``al descartar'', pero la cifra es un área acumulada hasta ese límite, no la FNMR en ese punto. ``Prácticamente empatado'' expresa cercanía descriptiva, no equivalencia estadística. Tampoco basta definir área sin aclarar si está normalizada.
+\textbf{Propuesta.} Especificar dataset, FMR y reconocedores; etiquetar el área hasta el umbral y su normalización conforme a la fuente. Usar ``valores próximos en este protocolo'' sin inferir significación. Las cifras principales citadas coinciden con la tabla del artículo, no se han detectado como inventadas. Fuente S01, tabla I y sección III-C.
+
+\hallazgo{A11}{Consistencia no demuestra fidelidad ni razonamiento causal}{3.3, consistencia y alucinaciones}{alta}
+\textbf{Problema.} ``Razonan de forma más coherente'' atribuye una propiedad más amplia que la asociación medida entre puntuaciones y etiquetas. Una explicación puede ser coherente con una puntuación y equivocarse sobre la imagen.
+\textbf{Propuesta.} Describir el resultado como consistencia interna, separada de fidelidad visual y de utilidad biométrica. Evitar convertir el resultado de unos modelos en una ley sobre todos los modelos grandes. La incorporación de Sony ya hace esta distinción; falta armonizar los pasajes anteriores.
+
+\hallazgo{A12}{Evaluación de FaceOracle demasiado comprimida}{3.3, párrafo FaceOracle}{alta}
+\textbf{Problema.} TSA del 97\,\% mide selección de herramientas sobre llamadas esperadas. Las referencias calculadas con OFIQ corresponden a preguntas sobre imágenes, mientras que las preguntas conceptuales tienen respuestas de referencia y métricas distintas. La afirmación de que todas las referencias proceden de OFIQ es demasiado amplia.
+\textbf{Propuesta.} Separar selección de herramientas y distancia de respuestas; explicar la dependencia de OFIQ solo para las medidas correspondientes. Mantener la limitación: no demuestra por sí sola utilidad biométrica independiente ni beneficio con usuarios. Fuente S02, sección 5 y tabla 3.
+
+\hallazgo{A13}{Coste sin todas sus condiciones}{3.3, coste}{media}
+\textbf{Problema.} El cociente aproximado es correcto, pero no se identifican lote y prompt; la latencia no es una propiedad universal del modelo.
+\textbf{Propuesta.} Completar con RTX 4090, lote 16 y prompt simple, y limitar la conclusión al entorno del estudio. No presentar esa medida como coste de cualquier despliegue. Fuente S01, sección V.
+
+\hallazgo{A14}{Citas próximas y versiones de los resultados}{3.1--3.3 y bibliografía}{media}
+\textbf{Problema.} Algunas cifras aparecen a varios párrafos de la cita inicial, sin tabla o figura de origen. Se mezclan referencias de conferencia con números consultados en preprints sin identificar versión.
+\textbf{Propuesta.} Añadir citas locales y referencias de tabla/sección en los bloques cuantitativos; registrar qué versión se utilizó. No fijar los números de referencia manualmente: BibTeX los renumera al añadir Hsu. La numeración [26]/[27] del mensaje ya no es estable.
+
+\hallazgo{A15}{Discrepancia bibliográfica de SER-FIQ}{bibliografia.bib, clave Terhorst\_2020\_CVPR}{media}
+\textbf{Problema.} La bibliografía usa Terhorst y páginas 5651--5660. La versión IEEE y la cita del código de autores usan Terhörst y 5650--5659, mientras que la versión abierta CVF muestra la otra paginación. Esto no es una referencia inexistente: hay una discrepancia entre versiones.
+\textbf{Propuesta.} Elegir una versión coherente, preservar el apellido con diéresis y, si se adopta IEEE, añadir su DOI y paginación. No corregir solo páginas sin identificar edición. Fuente S09.
+
+\hallazgo{A16}{Bibliografía incompleta y afirmación de verificación total}{bibliografia.bib y Memoria/README.md}{media}
+\textbf{Problema.} Hay referencias con solo título/año, con DOI o páginas ausentes, y cuatro entradas no citadas. El README afirma sin matices que todas están verificadas. No se ha acreditado la lectura íntegra de todas las fuentes.
+\textbf{Propuesta.} Uniformar autores, título, publicación, año y DOI o URL estable cuando exista. Registrar fuentes consultadas solo por resumen. No borrar entradas no citadas automáticamente: pueden ser material de trabajo. Distinguir existencia bibliográfica de lectura y comprobación de cada afirmación. No se ha detectado una clave citada inexistente.
+
+\hallazgo{A17}{Superlativos y conclusiones demasiado generales}{2.3, 3.1 y 3.4}{alta}
+\textbf{Problema.} ``El trabajo más completo hasta la fecha'' exige una búsqueda documentada; ``la utilidad biométrica no se menciona'' es más absoluto que una descripción acotada del survey; 3.4 extrapola evidencia limitada a VLMs en general.
+\textbf{Propuesta.} Usar ``estudio central de esta revisión'', especificar alcance y versión del survey y limitar los hallazgos a modelos/protocolos examinados. La revisión de 3.4 queda para cuando este punto sea aprobado, conforme a lo solicitado.
+
+\hallazgo{A18}{Repetición de motivación y definiciones}{1.1, 2.1 y comienzo de 3.3}{media}
+\textbf{Problema.} Se repiten calidad perceptual frente a utilidad y el problema de las puntuaciones sin explicación. En 1.1, el nuevo antecedente de Hsu anticipa la distinción que vuelve a explicarse a continuación.
+\textbf{Propuesta.} Reservar una motivación breve para 1.1, las definiciones para 2.1 y el contraste de resultados para 3.3. Decidir si Hsu debe quedarse como motivación histórica en 1.1 o describirse en 2.1. No suprimir recordatorios breves que tengan una función argumental distinta.
+
+\hallazgo{A19}{Repetición de la solución híbrida y los niveles textuales}{2.2, 2.3, 3.1, 3.3 y 3.4}{media}
+\textbf{Problema.} La explicación general de sistemas híbridos reaparece antes de FaceOracle, en el nuevo cierre de Shahreza y en las perspectivas; Q-Align y la conversión textual-numérica vuelven a introducirse indirectamente al final de 3.4 con Q-Bench.
+\textbf{Propuesta.} Definir el concepto en 2.2, describir FaceOracle en 3.1, discutir evidencia en 3.3 y reservar las consecuencias para 3.4. No confundir Q-Bench con Q-Align: son trabajos distintos. Recortar reiteraciones, no eliminar la relación entre ambos.
+
+\hallazgo{A20}{Registro académico y precisión terminológica}{especialmente 1.1 y sección 3}{media}
+\textbf{Problema.} Expresiones como ``todo depende'', ``se inventan problemas'', ``hermano de 32.000 millones'' o ``el modelo hace todo el trabajo'' simplifican en exceso. La variante ``VLMs/MLLMs/LMMs'' no está definida de forma homogénea. FMR/FNMR aparecen en nuevos resultados sin desarrollo formal suficiente.
+\textbf{Propuesta.} Sustituir solo expresiones identificadas por formulaciones observables; definir siglas y distinguir verificación, identificación y comparación. Mantener el español legible, sin hacerlo artificialmente técnico.
+
+\hallazgo{A21}{Estilo de citas mixto}{Hsu, SER-FIQ, SDD-FIQA y CLIB-FIQA}{baja}
+\textbf{Problema.} Autor-año y cita numérica se acumulan en algunas menciones, mientras otras usan solo autor y número. No es un error de atribución, pero resulta inconsistente.
+\textbf{Propuesta.} Adoptar un patrón uniforme compatible con IEEE: nombre del método y cita; o autor y cita cuando sea narrativo. Mantener el año solo cuando la cronología sea relevante.
+
+\hallazgo{A22}{Límites de las figuras conceptuales}{figuras curva-evr y esquema-enfoques}{media}
+\textbf{Problema.} La línea de descarte al azar se rotula como si nunca bajara, cuando representa un comportamiento esperado, no una garantía en una muestra finita. El esquema híbrido omite la selección de herramientas por el agente y puede leerse como una arquitectura exacta.
+\textbf{Propuesta.} Añadir ``comportamiento esperado'' y FMR fijada en EvR; marcar el otro esquema como simplificado o dibujar la interacción de herramientas. La figura EvR ya avisa correctamente de que no son datos reales: ese acierto debe conservarse.
+
+\hallazgo{A23}{Aviso de maquetación y legibilidad}{2.1, marcador de baselines; figuras/tablas}{media}
+\textbf{Problema.} Tras recompilar, hay un overfull hbox de 6,15 pt en el marcador pendiente de baselines (línea 45 de fundamentos). Es un aviso de maquetación, no un fallo de compilación. Algunas figuras y la tabla conceptual requieren revisión de tamaño al cerrar la versión final.
+\textbf{Propuesta.} Resolver el desbordamiento al sustituir ese marcador por texto, y revisar recortes, tamaño y posición de figuras. No se ha arreglado silenciosamente el marcador porque pertenece a A07 y los cambios de auditoría deben aprobarse.
+
+\hallazgo{A24}{Resumen, discusión y conclusiones todavía abiertos}{Resumen, 3.4 y 4}{alta}
+\textbf{Problema.} El resumen afirma que no se presentan resultados, aunque ya se analizan resultados publicados. Las conclusiones son un marcador. La discusión sigue siendo provisional.
+\textbf{Propuesta.} Tras aprobar las correcciones anteriores, revisar 3.4, redactar las conclusiones y actualizar el resumen con objetivo, enfoque, hallazgos y límites. No se ha hecho ahora, por instrucción expresa de Lucas.
+
+\hallazgo{A25}{Datos de autoría y portada}{configuracion.tex y portada.tex}{alta}
+\textbf{Problema.} Falta identificar a ambos alumnos y figuran profesor/curso pendientes y ``Borrador inicial''.
+\textbf{Propuesta.} Completar nombres oficiales de Lucas y Alex, David Ortega y curso 2026/2027; retirar la marca de borrador al aprobar la versión final. Los nombres completos no se deben adivinar.
+
+\hallazgo{A26}{Presentación requerida no localizada}{entregable de unas 20 diapositivas}{alta}
+\textbf{Problema.} No hay presentación en el repositorio examinado.
+\textbf{Propuesta.} Prepararla a partir de la memoria validada o aportar su ubicación si ya existe. Es un requisito explícito de la guía. No se ha creado una presentación como parte de esta auditoría.
+
+\hallazgo{A27}{Cierre de extensión y control de entrega}{documento completo y repositorio}{media}
+\textbf{Problema.} La versión auditada tiene 16 páginas físicas; algunas son preliminares y referencias. ``Unas 15'' no equivale a un máximo estricto de 15. Completar conclusiones y baselines puede cambiarlo. El README sigue describiendo una estructura inicial.
+\textbf{Propuesta.} Recontar tras cerrar el contenido, reducir repeticiones antes de comprimir tipografía y verificar el criterio de cómputo si el profesor lo especifica. Actualizar README, retirar marcadores, revisar PDF y preparar los entregables antes del 20 de diciembre. Sin commits ni push automáticos en esta fase.
+
+\section{Controles de citas y alcance de la verificación}
+Se han comprobado todas las claves y referencias internas de los fuentes: \textbf{32 entradas BibTeX, 28 claves citadas, ninguna clave citada inexistente, ninguna clave duplicada y ninguna etiqueta interna sin resolver o duplicada}. Las cuatro entradas no citadas son Bai\_2025\_arXiv, Mittal\_2012\_TIP, Narayan\_2026\_TBIOM y Wang\_2004\_TIP. BibTeX no las muestra en la bibliografía final si no se citan; no constituyen referencias espurias en el PDF.
+
+El cotejo externo se ha centrado en las nuevas aportaciones y en las fuentes que sostienen el argumento: Hsu, CLIB-FIQA, Q-Align, Sony, Shahreza, Sarıtaş, FaceOracle, los dos surveys y la norma ISO. Se han contrastado también metadatos y versiones de baselines y datasets. \textbf{Esto no certifica que se hayan leído íntegramente las 32 publicaciones.} Las referencias o afirmaciones no comprobadas en texto completo deben seguir identificándose como tales, como ya se hace con Estrada-Real.
+
+\textbf{Cifras comprobadas.} Los pares de pAUC 0,00624/0,00622, los porcentajes de degradaciones 79,8/39,7/8,7 y el 87,9\,\% de imágenes limpias coinciden con las tablas respectivas de Sarıtaş. Las latencias también coinciden; faltan sus condiciones en la memoria. El 97\,\% de FaceOracle corresponde a TSA, no a precisión biométrica. Estas verificaciones respaldan los datos, pero no validan por sí solas todas las interpretaciones que los acompañan.
+
+\textbf{Evidencia e inferencia.} Un buen resultado de reconocimiento no equivale a un buen estimador FIQA. Una explicación coherente no equivale a una explicación fiel, y una medida de componente normativo no demuestra por sí sola utilidad en cualquier reconocedor. La separación explícita de estos conceptos es el criterio central de esta revisión.
+
+\section{Fuentes principales para reproducir la auditoría}
+\begin{description}
+\item[S00.] Guía oficial facilitada por Lucas: \texttt{C:/Users/lucas/Pictures/trabajos\_BI\_oct26.pdf}, página 1. Se ha leído su texto y revisado visualmente la página de requisitos.
+\item[S01.] Sarıtaş et al. \href{https://arxiv.org/html/2605.17489v1}{Artículo completo en arXiv} y \href{https://lmi.fe.uni-lj.si/wp-content/uploads/2026/04/VLM_FIQA_FG26__camera_ready__compressed.pdf}{versión camera-ready de autores}. Tablas I, III y IV; secciones III-C y V.
+\item[S02.] Kabbani et al. \href{https://arxiv.org/html/2501.07202v1}{FaceOracle, texto completo}, especialmente sección 5 y tabla 3.
+\item[S03.] Ou et al. \href{https://openaccess.thecvf.com/content/CVPR2024/papers/Ou_CLIB-FIQA_Face_Image_Quality_Assessment_with_Confidence_Calibration_CVPR_2024_paper.pdf}{CLIB-FIQA, artículo CVPR 2024}, secciones 4.1--4.2 y tablas 1--4. Se ha descargado y extraído el texto completo para el contraste.
+\item[S04.] Wu et al. \href{https://proceedings.mlr.press/v235/wu24ah.html}{Q-Align, publicación ICML/PMLR}. Entrenamiento con niveles textuales frente a regresión directa; salida de puntuación.
+\item[S05.] Sony et al. \href{https://arxiv.org/html/2603.16629v3}{Explicaciones para comparación facial}, versión 3, especialmente abstract, III-B y conclusión. Su evaluación no demuestra fidelidad causal de cada atributo de FIQA.
+\item[S06.] Shahreza y Marcel. \href{https://arxiv.org/html/2510.14866v1}{Benchmark de reconocimiento facial}, resultados y conclusión. La ventaja de sistemas híbridos se propone aquí como interpretación, no como experimento demostrado por ese benchmark.
+\item[S07.] Hsu et al. \href{https://doi.org/10.1109/BCC.2006.4341617}{Artículo de 2006}; \href{https://pdfs.semanticscholar.org/0867/60e36698e38be54a86a0b9fac93748a11049.pdf}{presentación original de los autores}. El detalle de 27 medidas se contrasta además con el survey de Schlett; no se reclama prioridad histórica absoluta.
+\item[S08.] \href{https://www.iso.org/standard/81005.html}{ISO/IEC 29794-5:2025, ficha oficial}. Edición 1, abril de 2025.
+\item[S09.] \href{https://github.com/pterhoer/FaceImageQuality}{Código y cita de autores de SER-FIQ}; \href{https://conferences.computer.org/cvpr/pdfs/CVPR2020-1XMljIyuXWg2zC9bnL19Tw/716800f650/716800f650.pdf}{versión IEEE del artículo}. Distinguir su paginación de la versión CVF.
+\item[S10.] \href{https://arxiv.org/abs/2009.01103}{Schlett et al., survey FIQA}; \href{https://arxiv.org/html/2409.00031v1}{Zhang et al., survey de grandes modelos}. Este último es un preprint de 2024; la memoria cita también sus metadatos de publicación de 2025.
+\end{description}
+
+\section{Orden de aprobación sugerido}
+Primero A01 (apertura) y A02--A03 (método y contribución); después A05--A17 (evidencia y citas); a continuación A18--A23 (redundancia, estilo y figuras). Por último A24--A27 (cierre y entrega), actualizando el planteamiento con A04. Cada identificador puede aprobarse, rechazarse o matizarse por separado. La aprobación de uno no autoriza automáticamente el resto.
+\end{document}

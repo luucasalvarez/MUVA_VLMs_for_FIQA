@@ -2,85 +2,110 @@
 
 ## Contexto y objetivo
 
-Este repositorio (`vlm-fiqa`) contiene el trabajo de la asignatura Biometría Informática del Máster Universitario en Visión Artificial (URJC), correspondiente al tema 4: **Modelos de visión-lenguaje para analizar la calidad biométrica de imágenes faciales**.
+Este repositorio (`MUVA_VLMs_for_FIQA`) contiene el trabajo de la asignatura Biometría Informática del Máster Universitario en Visión Artificial (URJC), correspondiente al tema 4: **Modelos de visión-lenguaje para analizar la calidad biométrica de imágenes faciales**.
 
 El objetivo es estudiar el estado del arte de la evaluación de calidad de imágenes faciales (Face Image Quality Assessment, FIQA), con especial atención a los modelos de visión-lenguaje (Vision-Language Models, VLMs), y analizar en qué medida estos modelos permiten estimar la calidad biométrica y explicar los factores que la condicionan.
 
 La pregunta central del trabajo es: **¿pueden los VLMs evaluar y explicar la calidad de una imagen facial de manera que sus resultados se correspondan con su utilidad real para el reconocimiento biométrico, y no únicamente con su calidad perceptual?**
 
-Se trata principalmente de un trabajo teórico y de revisión comparativa de la literatura científica. El documento final tendrá aproximadamente 15 páginas, con formato de artículo científico y referencias bibliográficas, acompañado de una presentación de unas 20 diapositivas.
+Se trata de un trabajo teórico de revisión narrativa de la literatura científica. El documento final tendrá aproximadamente 15 páginas, con formato de artículo científico y referencias bibliográficas, acompañado de una presentación de unas 20 diapositivas.
+
+## Objetivos específicos
+
+1. Clasificar los enfoques utilizados para evaluar la calidad facial mediante VLMs.
+2. Comparar sus resultados teniendo en cuenta los protocolos de evaluación empleados en los trabajos revisados.
+3. Sintetizar sus aportaciones y limitaciones en utilidad biométrica, consistencia y fidelidad de las explicaciones.
+
+## Metodología y alcance
+
+La revisión narrativa toma como punto de partida el artículo *Employing Vision-Language Models for Face Image Quality Assessment*, de Sarıtaş et al. A partir de este artículo, la revisión ha consistido en buscar trabajos fundamentales en tres ámbitos: la evaluación de calidad biométrica facial (FIQA), los modelos de visión-lenguaje (VLMs) y la explicabilidad de sus resultados.
+
+La comparación se apoya en resultados publicados por los autores de los trabajos revisados. El alcance actual no incluye la ejecución de experimentos propios. Cualquier ampliación de ese alcance deberá acordarse expresamente y distinguirse de los resultados de la literatura.
 
 ## Estructura del trabajo
 
+El índice refleja la reorganización de la memoria según la propuesta del tutor. Describe el contenido previsto y no implica que todos los apartados estén terminados. El resumen y la bibliografía acompañan a las cuatro secciones principales.
+
 ### 1. Introducción
 
-- Contextualizar la evaluación de calidad dentro de los sistemas de reconocimiento facial y explicar su importancia para reducir los errores biométricos.
-- Introducir la diferencia entre calidad perceptual de una imagen y utilidad biométrica.
-- Presentar la motivación para incorporar VLMs: obtener evaluaciones interpretables y recomendaciones que permitan mejorar la captura facial.
-- Definir los objetivos y el alcance del trabajo.
+#### 1.1. Contexto y motivación
 
-### 2. Estado del arte
+- Presentar el problema de calidad de las imágenes faciales y su relación con los errores de reconocimiento.
+- Distinguir calidad perceptual y utilidad biométrica e introducir los antecedentes de FIQA.
+- Motivar el uso de VLMs para estimar calidad y ofrecer explicaciones.
 
-Se seguirá una progresión desde los fundamentos generales de la evaluación de calidad de imágenes hasta su aplicación biométrica mediante modelos de visión-lenguaje.
+#### 1.2. Objetivos y alcance del trabajo
 
-#### 2.1. Image Quality Assessment (IQA)
+- Formular la pregunta de investigación y los tres objetivos específicos.
+- Explicar el punto de partida y el enfoque de revisión narrativa.
+- Delimitar el análisis a la evidencia publicada y presentar la organización de la memoria.
 
-- Definición de calidad de imagen y principales factores que la afectan: iluminación, desenfoque, ruido, resolución y compresión.
-- Métodos con referencia completa (FR-IQA), referencia reducida (RR-IQA) y sin referencia (NR-IQA).
-- Diferencias entre IQA general y FIQA: pose, expresión, oclusiones y condiciones de captura facial; relación con el rendimiento del reconocimiento.
+### 2. Fundamentos y estado del arte
 
-#### 2.2. Vision-Language Models (VLMs)
+#### 2.1. Evaluación de calidad de imagen y calidad biométrica facial
 
-- Fundamentos de los modelos multimodales y del aprendizaje conjunto de representaciones visuales y textuales.
-- Arquitecturas y enfoques representativos: modelos contrastivos como CLIP y modelos multimodales generativos como Qwen-VL y LLaVA.
-- Estrategias de adaptación a nuevas tareas: zero-shot, few-shot y fine-tuning.
+- Introducir IQA y las perspectivas de fidelidad, calidad perceptual y calidad funcional.
+- Distinguir evaluación subjetiva y objetiva y los métodos FR-IQA, RR-IQA y NR-IQA.
+- Organizar 2.1 en conceptos generales, métodos con y sin referencia, y calidad biométrica y métodos especializados (2.1.3).
+- Explicar la utilidad biométrica, las curvas de error frente a rechazo y las métricas necesarias para interpretar los resultados.
+- Contextualizar la calidad perceptual facial con trabajos como DSL-FIQA.
+- Describir los métodos especializados SER-FIQ, SDD-FIQA, FaceQAN, eDifFIQA y ViT-FIQA, y las limitaciones de las puntuaciones escalares.
 
-#### 2.3. Deep Learning aplicado a Image Quality Assessment
+#### 2.2. Modelos de visión-lenguaje: fundamentos y arquitecturas
 
-- Evolución desde métricas tradicionales hasta métodos basados en redes neuronales profundas.
-- Métodos basados en CNN, transformers y otras arquitecturas relevantes.
-- Métodos específicos de FIQA basados en la utilidad biométrica y en las representaciones de los modelos de reconocimiento facial: SER-FIQ, SDD-FIQA, FaceQAN, ViT-FIQA y eDifFIQA, entre otros.
-- Limitaciones de los métodos que proporcionan únicamente puntuaciones escalares de calidad.
+- Explicar las representaciones visuales y textuales y los enfoques contrastivos, de fusión multimodal y generativos.
+- Presentar CLIP, LLaVA y Qwen-VL como ejemplos.
+- Distinguir zero-shot, few-shot in-context y fine-tuning, así como modelos generalistas, adaptados a caras y sistemas híbridos.
 
-#### 2.4. VLMs aplicados a IQA y FIQA
+#### 2.3. Aplicación de los VLM a la evaluación de calidad de imagen facial
 
-- Uso de modelos visión-lenguaje para estimar calidad, detectar degradaciones y generar explicaciones en lenguaje natural.
-- Trabajos representativos en IQA general, como Q-Align, y en FIQA, como CLIB-FIQA.
-- Análisis de métodos generativos recientes, especialmente el artículo de referencia del proyecto, que estudia VLMs generalistas en un escenario zero-shot.
-- Comparación conceptual entre puntuaciones de calidad, etiquetas de atributos, explicaciones textuales y sistemas híbridos que combinan FIQA especializado con VLMs.
+- Organizar los enfoques de evaluación de calidad mediante VLMs y contextualizar el survey de Zhang et al.
+- Describir el mecanismo de CLIB-FIQA y su calibración de confianza; reservar sus resultados experimentales para 3.2.
+- Presentar Q-Align como antecedente de calidad perceptual y delimitar su comparabilidad con FIQA biométrica.
 
-### 3. Experimentación y evaluación comparativa
+### 3. Análisis de los VLM para la evaluación de calidad biométrica facial
 
-El objetivo de este apartado es comparar los enfoques más utilizados y los avances recientes mediante los protocolos, datasets, métricas y resultados experimentales disponibles en la literatura. No se presupone la ejecución de experimentos propios: su posible incorporación se decidirá según el alcance acordado con el profesor y los recursos disponibles.
+#### 3.1. Métodos y enfoques representativos
 
-#### 3.1. Datasets y protocolos
+- Analizar VLMs generalistas en zero-shot, con el estudio de Sarıtaş et al. como referencia central.
+- Identificar la adaptación supervisada mediante CLIB-FIQA, remitiendo a su mecanismo en 2.3.
+- Presentar los datasets y protocolos empleados en los estudios revisados.
+- Examinar FaceOracle como sistema híbrido y comparar conceptualmente los enfoques.
 
-Estudiar los conjuntos de datos utilizados en el campo, sus características y los escenarios de evaluación que representan. Como punto de partida:
+#### 3.2. Capacidad para identificar degradaciones y estimar la calidad biométrica
 
-| Dataset | Interés para el trabajo |
-| --- | --- |
-| LFW | Verificación facial en condiciones no controladas. |
-| IJB-B | Reconocimiento facial con variaciones reales de captura, pose y oclusión. |
-| SCFace | Imágenes de vigilancia obtenidas a diferentes distancias. |
-| CelebA-HQ | Imágenes de alta calidad y generación de degradaciones sintéticas controladas. |
+- Comparar la utilidad biométrica mediante los resultados de reconocimiento publicados.
+- Contrastar la evidencia de estimación zero-shot y adaptación supervisada, incorporando los resultados y la ablación de CLIB-FIQA sin comparar directamente cifras de protocolos diferentes.
+- Analizar la sensibilidad a las condiciones de vigilancia y la detección de degradaciones.
+- Identificar las condiciones de cada métrica, dataset y reconocedor antes de comparar cifras.
 
-Se podrán incorporar otros datasets relevantes conforme avance la revisión bibliográfica, distinguiendo aquellos orientados a calidad perceptual de los que permiten medir utilidad biométrica.
+#### 3.3. Explicabilidad, robustez y limitaciones
 
-#### 3.2. Comparación de métodos y resultados
+- Distinguir consistencia interna, fidelidad visual y utilidad biométrica.
+- Analizar sensibilidad al prompt, alucinaciones, coste y limitaciones de cada enfoque.
+- Distinguir estabilidad de las puntuaciones absolutas y de la ordenación de imágenes.
+- Examinar la evidencia relacionada de Sony et al. y Shahreza y Marcel, distinguiendo reconocimiento facial y FIQA.
 
-- Comparar métodos FIQA especializados con enfoques basados en VLMs, teniendo en cuenta los modelos de reconocimiento facial empleados, el preprocesamiento y los protocolos de cada estudio.
-- Analizar la utilidad biométrica mediante curvas Error-versus-Reject (EvR), FNMR a FMR fija y áreas parciales bajo la curva (pAUC).
-- Evaluar la capacidad de detectar y explicar degradaciones, la fidelidad de las explicaciones, las alucinaciones, la consistencia de las puntuaciones y la sensibilidad al prompt.
-- Considerar el coste computacional y la latencia cuando se disponga de mediciones comparables.
+#### 3.4. Discusión y perspectivas futuras
 
-Los resultados se organizarán mediante tablas y figuras que faciliten la comparación. No se compararán directamente cifras obtenidas bajo protocolos incompatibles sin explicar sus diferencias. Se distinguirán los resultados publicados de cualquier resultado experimental propio.
+- Sintetizar la respuesta a la pregunta de investigación y los límites de la evidencia.
+- Discutir adaptación a FIQA, sistemas híbridos, evaluación de explicaciones, privacidad y sesgos.
+- Proponer como evaluación futura degradaciones controladas que permitan contrastar descripción, puntuación de calidad y rendimiento del reconocedor.
+- Revisar este apartado tras completar y validar los fundamentos y el análisis.
 
-### 4. Conclusiones y horizontes futuros
+### 4. Conclusiones
 
-- Sintetizar los principales hallazgos del estado del arte y la evaluación comparativa.
-- Valorar si los VLMs ofrecen una estimación de calidad realmente alineada con la utilidad biométrica y qué ventajas aportan en explicabilidad.
-- Discutir las limitaciones actuales: alucinaciones, dependencia de la arquitectura y del prompt, generalización, coste computacional y posibles sesgos.
-- Identificar líneas futuras: modelos especializados mediante fine-tuning, sistemas híbridos, mejores benchmarks de explicabilidad y validación en escenarios biométricos reales.
+- Responder a la pregunta central a partir de la evidencia revisada.
+- Resumir las aportaciones y limitaciones de los VLMs para estimar y explicar utilidad biométrica.
+- Cerrar con la idea principal del trabajo, sin introducir resultados nuevos.
+
+## Criterios de comparación
+
+- Registrar las fuentes, versiones de los modelos, datasets, preprocesamiento, reconocedores y protocolos relevantes.
+- Distinguir calidad perceptual, utilidad biométrica, consistencia y fidelidad de las explicaciones.
+- Comparar cifras solo cuando sus protocolos sean compatibles; explicar las diferencias cuando no lo sean.
+- Atribuir los resultados a sus publicaciones y separar de ellos las interpretaciones y perspectivas propias.
+- Presentar las limitaciones y la falta de evidencia cuando corresponda, sin inventar resultados.
 
 ## Artículo de referencia
 
