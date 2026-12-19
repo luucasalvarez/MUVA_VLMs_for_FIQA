@@ -1,26 +1,26 @@
 \section{Introducción}
 \label{sec:introduccion}
 \subsection{Contexto y motivación}
-En un sistema de reconocimiento facial, no todas las imágenes son igual de útiles. Las fotos de baja calidad, ya sea por desenfoque, mala iluminación u otros factores, pueden aumentar de forma notable la tasa de falso rechazo, es decir, que el sistema no reconozca a una persona que sí es quien dice ser~\cite{Saritas_2026_FG}. Por eso la evaluación de calidad facial se ha convertido en un paso previo habitual en estos sistemas~\cite{Schlett_2022_CSUR}. En el caso de los documentos de identidad, conviene distinguir los requisitos de captura y presentación establecidos por la autoridad emisora, apoyados en especificaciones como las de la Organización de Aviación Civil Internacional (ICAO), de las medidas de calidad definidas en normas como ISO/IEC 29794-5~\cite{Kabbani_2024_ECCVW,ISO_29794_5}. Estas medidas aportan información sobre la imagen, pero su utilidad biométrica debe evaluarse mediante el rendimiento del sistema de reconocimiento considerado~\cite{Schlett_2022_CSUR}.
+En un sistema de reconocimiento facial no todas las imágenes sirven igual. Una foto borrosa, mal iluminada o con otros defectos puede aumentar bastante la tasa de falso rechazo, es decir, que el sistema no reconozca a una persona que sí es quien dice ser~\cite{Saritas_2026_FG}. Por eso, evaluar la calidad de la imagen facial se ha convertido en un paso previo habitual~\cite{Schlett_2022_CSUR}. En los documentos de identidad hay que separar dos cosas: por un lado, los requisitos de captura y presentación que fija la autoridad emisora, apoyados en especificaciones como las de la Organización de Aviación Civil Internacional (ICAO); por otro, las medidas de calidad que definen normas como la ISO/IEC 29794-5~\cite{Kabbani_2024_ECCVW,ISO_29794_5}. Estas medidas dicen cosas sobre la imagen, pero para saber si son útiles para la biometría hay que mirar cómo rinde el sistema de reconocimiento concreto~\cite{Schlett_2022_CSUR}.
 
-Un antecedente temprano de esta evaluación orientada al reconocimiento es el trabajo de Hsu et al. (2006), \textit{Quality Assessment of Facial Images}~\cite{Hsu_2006_BCC}, que fusiona 27 medidas diseñadas manualmente, entre otros mecanismos mediante una red neuronal, y las relaciona con el rendimiento del reconocedor.
+Un antecedente temprano de esta idea es el trabajo de Hsu et al. (2006), \textit{Quality Assessment of Facial Images}~\cite{Hsu_2006_BCC}, que fusiona 27 medidas diseñadas a mano, entre otros mecanismos con una red neuronal, y las relaciona con el rendimiento del reconocedor.
 
-Los métodos FIQA más avanzados se apoyan en señales del propio reconocedor facial y se correlacionan bien con la utilidad biométrica, pero devuelven solo una puntuación. Esa falta de transparencia limita su uso cuando hay una persona en el proceso, como en el control automático de fronteras, donde hace falta un consejo que se pueda aplicar, del tipo <<acérquese a la cámara>>~\cite{Saritas_2026_FG}. Los modelos de visión-lenguaje (\textit{Vision-Language Models}, VLMs) abren una posible salida. Pueden describir una imagen en lenguaje natural y ya se usan para razonar sobre la calidad de imágenes en general y para generar explicaciones en tareas faciales como el reconocimiento de atributos~\cite{Saritas_2026_FG}. Queda abierta, sin embargo, una pregunta: si ese razonamiento visual coincide con lo que necesita la biometría, que es la utilidad y no el aspecto de la imagen~\cite{Saritas_2026_FG}.
+Los métodos FIQA más avanzados se apoyan en señales del propio reconocedor facial y se correlacionan bien con la utilidad biométrica, pero devuelven solo un número. Esa falta de transparencia es un problema cuando hay una persona en el proceso, como en el control automático de fronteras, donde hace falta un consejo que se pueda aplicar, del tipo <<acérquese a la cámara>>~\cite{Saritas_2026_FG}. Aquí aparecen los modelos de visión-lenguaje (\textit{Vision-Language Models}, VLMs). Pueden describir una imagen con palabras y ya se usan para razonar sobre la calidad de imágenes en general y para generar explicaciones en tareas faciales como el reconocimiento de atributos~\cite{Saritas_2026_FG}. Nos queda, sin embargo, una pregunta: si ese razonamiento visual coincide con lo que necesita la biometría, que es la utilidad y no el aspecto de la imagen~\cite{Saritas_2026_FG}.
 
-El aprendizaje conjunto de calidad y atributos visuales, como en CLIB-FIQA~\cite{Ou_2024_CVPR}, permite también relacionar las representaciones multimodales con la utilidad biométrica.
+Aprender a la vez la calidad y atributos visuales, como hace CLIB-FIQA~\cite{Ou_2024_CVPR}, también permite relacionar las representaciones multimodales con la utilidad biométrica.
 
 \subsection{Objetivos y alcance del trabajo}
-La pregunta que guía el trabajo es la siguiente:
+La pregunta que nos guía es la siguiente:
 \begin{quote}
 ¿Pueden los VLMs evaluar y explicar la calidad de una imagen facial de manera que sus resultados se correspondan con su utilidad real para el reconocimiento biométrico y no únicamente con su calidad perceptual?
 \end{quote}
-Para responderla, el trabajo plantea tres objetivos específicos:
+Para responderla nos hemos marcado tres objetivos:
 \begin{enumerate}
-\item Clasificar los enfoques utilizados para evaluar la calidad facial mediante VLMs.
-\item Comparar sus resultados teniendo en cuenta los protocolos de evaluación empleados en los trabajos revisados.
-\item Sintetizar sus aportaciones y limitaciones en utilidad biométrica, consistencia y fidelidad de las explicaciones.
+\item Clasificar los enfoques que se usan para evaluar la calidad facial con VLMs.
+\item Comparar sus resultados teniendo en cuenta los protocolos de evaluación de cada trabajo.
+\item Resumir sus aportaciones y limitaciones en utilidad biométrica, consistencia y fidelidad de las explicaciones.
 \end{enumerate}
 
-El trabajo adopta una revisión narrativa de la literatura que toma como punto de partida el artículo \textit{Employing Vision-Language Models for Face Image Quality Assessment}, de Sarıtaş et al.~\cite{Saritas_2026_FG}. A partir de este artículo, la revisión ha consistido en buscar trabajos fundamentales en tres ámbitos: la evaluación de calidad biométrica facial (FIQA), los modelos de visión-lenguaje (VLMs) y la explicabilidad de sus resultados. El análisis se apoya en los resultados publicados por los autores de los trabajos revisados.
+Hemos hecho una revisión narrativa de la literatura. Partimos del artículo \textit{Employing Vision-Language Models for Face Image Quality Assessment}, de Sarıtaş et al.~\cite{Saritas_2026_FG}, y desde ahí buscamos trabajos fundamentales en tres ámbitos: la evaluación de calidad biométrica facial (FIQA), los modelos de visión-lenguaje (VLMs) y la explicabilidad de sus resultados. Nos apoyamos en los resultados que publican los autores de cada trabajo.
 
-La sección~\ref{sec:arte} presenta los fundamentos y el estado del arte; la sección~\ref{sec:analisis} analiza los trabajos más representativos y discute sus resultados; y la sección~\ref{sec:conclusiones} recoge las conclusiones.
+En la sección~\ref{sec:arte} presentamos los fundamentos y el estado del arte; en la sección~\ref{sec:analisis} analizamos los trabajos más representativos y discutimos sus resultados; y en la sección~\ref{sec:conclusiones} recogemos las conclusiones.
